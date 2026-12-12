@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Fatima | SITE 1101 Portfolio</title>
+  <meta name="description" content="Background, qualifications, coursework, skills, and community activities of Fatima, undergraduate Information Systems student.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">F.</span>
+        <span data-student-name>Fatima</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        data-nav-toggle
+      >Menu</button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation" data-primary-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link" href="about.html" aria-current="page">About</a></li>
+          <li><a class="site-nav__link" href="projects.html">Projects</a></li>
+          <li><a class="site-nav__link" href="resume.html">Interactive Resume</a></li>
+        </ul>
+        <a
+          class="site-nav__repo"
+          href="#repository-setup"
+          data-repo-link
+          aria-label="Website GitHub repository link"
+        >
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+          </svg>
+          <span>GitHub Repo</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-intro" aria-labelledby="about-heading">
+      <div class="container page-intro__inner">
+        <span class="eyebrow">Background &amp; Experience</span>
+        <h1 id="about-heading">About Fatima</h1>
+        <p class="lead" data-about-intro>
+          I started this semester curious about how a physical switch becomes software on a screen. Working through small lab assignments made that bridge concrete: first with breadboards and logic gates, then with teaching beginners during Hour of Code, and now by organizing and publishing this static site.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="story-heading">
+      <div class="container grid-2">
+        <article class="card">
+          <h2 id="story-heading">How I approach technical work</h2>
+          <p>
+            My approach to studying Information Systems is practical: break a problem into small pieces, test each piece by itself, and write down what failed so I do not repeat the same mistake twice.
+          </p>
+          <p>
+            When a circuit LED refuses to light or a layout breaks on a narrow phone screen, I prefer narrowing the cause step by step instead of guessing. That habit has helped just as much in group robotics labs as it does when committing incremental changes in Git.
+          </p>
+        </article>
+
+        <article class="card card--accent-top">
+          <h2>What matters to me in a project</h2>
+          <ul>
+            <li><strong>Explainability:</strong> Every file, function, and design decision should be something I can walk through without reading off a script.</li>
+            <li><strong>Accessibility by default:</strong> Keyboard navigation, clear contrast, descriptive alt text, and working offline assets come before decorative effects.</li>
+            <li><strong>Clean organization:</strong> Separating data, styles, and scripts keeps updates predictable when deadlines are close.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--tinted" aria-labelledby="qualifications-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Qualifications</span>
+            <h2 id="qualifications-heading">Education &amp; academic foundation</h2>
+          </div>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <div class="timeline__period">2026 – Present</div>
+            <h3>Undergraduate Studies in Information Systems</h3>
+            <p class="muted">Placeholder — Fatima can replace this line with her exact university, degree title, and expected graduation year in <code>about.html</code> and <code>data/profile.json</code>.</p>
+            <p>Relevant coursework includes <strong>SITE 1101: Principles of Information Systems</strong>, digital logic lab work, introductory robotics, structured problem solving, and collaborative Git workflows.</p>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__period">Completed</div>
+            <h3>High School Diploma</h3>
+            <p class="muted">Placeholder — Fatima can add her high school name, graduation year, and any academic distinctions.</p>
+            <p>Built habits in mathematics, analytical writing, and team-based student activities before entering university.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="activities-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Conducted Activities</span>
+            <h2 id="activities-heading">Activities inside and beyond SITE 1101</h2>
+            <p class="muted">Course labs gave me structure, while outreach and self-directed practice helped me test what I actually understood.</p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card--warm-top">
+            <span class="preview-card__meta">Course Outreach</span>
+            <h3>Hour of Code Facilitator</h3>
+            <p>
+              Co-led a 60-minute introductory programming session for school students. We began with an unplugged floor-grid activity before moving to visual loops and conditionals in pairs.
+            </p>
+          </article>
+
+          <article class="card card--accent-top">
+            <span class="preview-card__meta">Campus Study</span>
+            <h3>Lab Debugging &amp; Peer Study Group</h3>
+            <p>
+              Met regularly with classmates to verify truth tables, double-check breadboard rails before powering circuits, and practice clean Git branches and commit messages.
+            </p>
+          </article>
+
+          <article class="card card--accent-top">
+            <span class="preview-card__meta">Independent Practice</span>
+            <h3>Web Accessibility Testing</h3>
+            <p>
+              Audited personal pages using only a keyboard, reduced-motion settings, narrow mobile viewports, and disabled JavaScript to verify every page stays readable and functional.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Toolkit</span>
+            <h2 id="skills-heading">Technical &amp; collaborative skills</h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Systems &amp; Hardware</h3>
+            <ul>
+              <li>Boolean algebra and truth-table verification</li>
+              <li>Solderless breadboard wiring and continuity checks</li>
+              <li>Basic light &amp; distance sensor calibration for robotics</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Web &amp; Version Control</h3>
+            <ul>
+              <li>Semantic HTML5 and landmark structure</li>
+              <li>Responsive CSS Grid, Flexbox, and design tokens</li>
+              <li>Modular vanilla JavaScript without frameworks</li>
+              <li>Git commits, repository hygiene, and GitHub Pages</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Communication &amp; Delivery</h3>
+            <ul>
+              <li>Explaining technical concepts clearly to beginners</li>
+              <li>Writing concise READMEs and reproducible lab notes</li>
+              <li>Pair debugging and splitting team tasks realistically</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="button-row">
+          <a class="btn btn--primary" href="projects.html">See Projects in Detail</a>
+          <a class="btn btn--warm" href="resume.html">Try the Interactive Resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="repository-setup">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <p class="brand">
+            <span class="brand__mark" aria-hidden="true">F.</span>
+            <span data-student-name>Fatima</span>
+          </p>
+          <p class="muted" data-site-tagline>
+            Undergraduate student studying Information Systems and building clear, dependable systems from logic gates up to the web.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__title">Pages</h2>
+          <ul class="site-footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Interactive Resume</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__title">Source &amp; Configuration</h2>
+          <p>
+            <a class="repo-icon-link" href="#repository-setup" data-repo-link>
+              <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+              </svg>
+              <span>Website GitHub Repository</span>
+            </a>
+          </p>
+          <p class="repo-note-box" data-repo-status>
+            Repository link placeholder: set <code>site.repositoryUrl</code> in <code>data/profile.json</code> to point all GitHub icons to your live repository.
+          </p>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span data-site-course>SITE 1101: Principles of Information Systems</span>
+        <span>Built with semantic HTML, modular CSS, and vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+  <script src="js/data-loader.js" defer></script>
+</body>
+</html>
