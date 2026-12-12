@@ -1,0 +1,375 @@
+/* Styles for the Circuit Switchboard interactive gamified resume */
+
+/* Hide interactive game shell until JS enhances the page; <noscript> renders static resume */
+.game-shell {
+  display: none;
+}
+
+html.js-enhanced .game-shell {
+  display: block;
+}
+
+.game-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  margin-bottom: var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.game-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.game-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.75rem;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.game-stat--powered {
+  background: var(--color-accent-soft);
+  border-color: #9ec9c4;
+  color: var(--color-accent-strong);
+}
+
+.game-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.game-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+/* Circuit Board container */
+.board-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-md);
+}
+
+.board-panel__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.board-panel__hint {
+  font-size: var(--text-xs);
+  color: var(--color-ink-muted);
+  margin: 0;
+}
+
+/* 6 columns x 5 rows responsive grid */
+.circuit-board {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  padding: 10px;
+  background-color: #202a2e;
+  border-radius: var(--radius-md);
+  border: 2px solid #141c1f;
+  user-select: none;
+}
+
+.circuit-cell {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border-radius: 8px;
+  border: 1.5px solid #314147;
+  background: #28353a;
+  color: #f7f4ee;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  transition: border-color var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-fast) var(--ease-standard),
+    box-shadow var(--duration-fast) var(--ease-standard);
+}
+
+.circuit-cell--empty {
+  background: #222d31;
+  border-color: #2a373c;
+  pointer-events: none;
+}
+
+.circuit-cell--empty::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #35444a;
+}
+
+.circuit-cell--conduit,
+.circuit-cell--station,
+.circuit-cell--source {
+  cursor: pointer;
+}
+
+.circuit-cell--conduit:hover {
+  border-color: #9ec9c4;
+  background: #2f3f45;
+}
+
+.circuit-cell--powered {
+  border-color: #4dc0b2;
+  background: #1a3f3d;
+  box-shadow: inset 0 0 0 1px rgba(77, 192, 178, 0.35);
+}
+
+.circuit-cell--source {
+  border-color: #e48358;
+  background: #40261d;
+  cursor: default;
+}
+
+.circuit-cell--station {
+  border-color: #7c8f96;
+  background: #2b3940;
+}
+
+.circuit-cell--station.circuit-cell--powered {
+  border-color: #5ee0cf;
+  background: #0e5a5a;
+}
+
+.circuit-cell--selected {
+  box-shadow: 0 0 0 3px #f3b562;
+}
+
+.circuit-cell--hint {
+  border-color: #f3b562;
+  box-shadow: 0 0 0 3px rgba(243, 181, 98, 0.75);
+}
+
+.circuit-cell:focus-visible {
+  outline: 3px solid #f3b562;
+  outline-offset: 2px;
+  z-index: 2;
+}
+
+.circuit-cell__svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.circuit-cell__rotor {
+  transform-box: view-box;
+  transform-origin: 32px 32px;
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.circuit-cell__badge {
+  position: absolute;
+  bottom: 3px;
+  right: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #f7f4ee;
+  background: rgba(20, 28, 31, 0.75);
+  padding: 2px 4px;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.board-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+  font-size: var(--text-xs);
+  color: var(--color-ink-muted);
+}
+
+.board-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.board-legend__swatch {
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 3px;
+  border: 1px solid rgba(24, 32, 38, 0.25);
+}
+
+.board-legend__swatch--source {
+  background: #d97a54;
+}
+
+.board-legend__swatch--powered {
+  background: #2cb5a5;
+}
+
+.board-legend__swatch--idle {
+  background: #6c7c82;
+}
+
+/* Station Dossier Panel */
+.dossier-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-md);
+}
+
+.station-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.station-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.38rem 0.7rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--color-border-strong);
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.station-pill--powered {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+  color: var(--color-accent-strong);
+}
+
+.station-pill[aria-pressed="true"] {
+  background: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-ink-inverse);
+}
+
+.dossier-card {
+  padding: var(--space-4);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.dossier-card__status {
+  display: inline-block;
+  margin-bottom: var(--space-2);
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.dossier-card__status--online {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-strong);
+}
+
+.dossier-card__status--offline {
+  background: var(--color-warm-soft);
+  color: #8f3618;
+}
+
+.dossier-complete-banner {
+  margin-top: var(--space-4);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-accent-soft);
+  border: 1.5px solid var(--color-accent);
+  color: var(--color-accent-strong);
+  font-weight: 600;
+}
+
+/* Full Linear Resume section (always available below when toggled, and primary in noscript) */
+.linear-resume {
+  margin-top: var(--space-6);
+}
+
+.linear-resume__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.resume-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+}
+
+.resume-card__meta {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-warm);
+  margin-bottom: var(--space-1);
+}
+
+@media (max-width: 960px) {
+  .game-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .board-panel,
+  .dossier-panel {
+    padding: var(--space-4);
+  }
+
+  .circuit-board {
+    gap: 4px;
+    padding: 6px;
+  }
+
+  .circuit-cell__badge {
+    font-size: 0.58rem;
+    padding: 1px 3px;
+  }
+
+  .linear-resume__grid {
+    grid-template-columns: 1fr;
+  }
+}
