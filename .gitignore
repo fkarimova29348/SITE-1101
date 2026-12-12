@@ -1,0 +1,16 @@
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings and local caches
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and local environment files
+*.log
+.env
+.env.local

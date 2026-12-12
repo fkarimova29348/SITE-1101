@@ -1,0 +1,258 @@
+{
+  "site": {
+    "projectName": "Fatima — Personal Portfolio",
+    "studentName": "Fatima",
+    "tagline": "Undergraduate student studying Information Systems and building clear, dependable systems from logic gates up to the web.",
+    "course": "SITE 1101: Principles of Information Systems",
+    "repositoryUrl": "",
+    "repositoryLabel": "View website source on GitHub"
+  },
+  "home": {
+    "eyebrow": "SITE 1101 Portfolio",
+    "headline": "Hi, I'm Fatima. I learn by wiring circuits, writing clean code, and testing how systems behave.",
+    "summary": "I am an undergraduate student working through hardware fundamentals, introductory robotics, community coding workshops, and static web development. This site documents my coursework projects and doubles as an interactive resume.",
+    "profilePhoto": {
+      "src": "assets/images/profile-fatima.svg",
+      "alt": "Illustrated placeholder portrait for Fatima featuring her initials and notebook grid backdrop — replace with a personal photo",
+      "caption": "Placeholder portrait — Fatima can replace assets/images/profile-fatima.svg with her own photo."
+    },
+    "focusAreas": [
+      {
+        "label": "Current Focus",
+        "value": "HTML, CSS, vanilla JavaScript, and Git workflows"
+      },
+      {
+        "label": "Coursework Track",
+        "value": "Boolean logic, Hour of Code outreach, and robotics"
+      },
+      {
+        "label": "Design Priority",
+        "value": "Readable layouts that work with keyboard navigation and offline assets"
+      }
+    ]
+  },
+  "about": {
+    "intro": "I started this semester curious about how a physical switch becomes software on a screen. Working through small lab assignments made that bridge concrete: first with breadboards and logic gates, then with teaching beginners during Hour of Code, and now by organizing and publishing this static site.",
+    "background": [
+      "My approach to studying Information Systems is practical: take a problem apart into small pieces, test each piece by itself, and write down what failed so I do not repeat the same mistake twice.",
+      "Outside lab deadlines, I enjoy documenting notes clearly, helping classmates debug wiring or Git merge issues, and exploring how everyday software can stay lightweight and accessible on slow connections."
+    ],
+    "qualifications": [
+      {
+        "period": "2026 – Present",
+        "title": "Undergraduate Program in Information Systems (Replace with exact degree & university)",
+        "detail": "Core foundations in Principles of Information Systems (SITE 1101), problem solving, digital logic, and version control."
+      },
+      {
+        "period": "Completed",
+        "title": "High School Diploma (Replace with school name & honors)",
+        "detail": "Focused on mathematics, analytical writing, and collaborative school clubs."
+      }
+    ],
+    "activities": [
+      {
+        "title": "Hour of Code Volunteer Facilitator",
+        "context": "SITE 1101 Outreach Activity",
+        "summary": "Co-led an introductory programming session for school students, guiding small groups through visual logic puzzles and encouraging them to test ideas rather than wait for the right answer."
+      },
+      {
+        "title": "Lab Debugging & Peer Study Group",
+        "context": "Coursework & Campus Community",
+        "summary": "Met weekly with classmates to trace truth tables, double-check breadboard jumper wiring, and practice Git branching and pull requests before deadlines."
+      },
+      {
+        "title": "Independent Web Accessibility Practice",
+        "context": "Self-Directed Learning",
+        "summary": "Tested personal pages using keyboard-only navigation, reduced-motion settings, and disabled JavaScript to see how real constraints shape better markup."
+      }
+    ],
+    "skills": [
+      {
+        "group": "Core Systems & Hardware",
+        "items": [
+          "Boolean algebra & truth tables",
+          "Solderless breadboard prototyping",
+          "Basic sensor calibration & robotics logic"
+        ]
+      },
+      {
+        "group": "Web & Version Control",
+        "items": [
+          "Semantic HTML5 & accessible forms",
+          "Responsive CSS Grid & Flexbox",
+          "Modular vanilla JavaScript",
+          "Git commits, branches, and GitHub Pages"
+        ]
+      },
+      {
+        "group": "Communication & Teamwork",
+        "items": [
+          "Explaining technical ideas to beginners",
+          "Structured technical documentation",
+          "Pair debugging and milestone planning"
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "project-1",
+      "number": "Project 01",
+      "category": "hardware",
+      "categoryLabel": "Hardware & Logic",
+      "title": "Logic Gate Breadboard Lab",
+      "timeframe": "SITE 1101 · Lab Project 1",
+      "role": "Circuit Builder & Documenter",
+      "image": "assets/images/project-logic-gates.svg",
+      "imageAlt": "Diagram of a breadboard logic gate circuit with switches, resistors, IC chip, and output LEDs",
+      "summary": "Constructed working AND, OR, NOT, and XOR circuits on a solderless breadboard to verify Boolean truth tables directly with physical switches and LEDs.",
+      "challenge": "Loose jumper wires and swapped power rails initially caused false LED readings. Checking continuity row by row and color-coding power, ground, and signal wires made troubleshooting predictable.",
+      "outcome": "Verified every input combination against expected outputs and documented clear wiring diagrams so teammates could rebuild the circuit in under ten minutes.",
+      "tools": ["Breadboard", "Logic ICs", "Switches & LEDs", "Truth Tables"],
+      "detailType": "truth-table",
+      "detailHeading": "Verified XOR Gate Truth Table",
+      "truthTable": [
+        { "a": "0", "b": "0", "out": "0 (LED off)" },
+        { "a": "0", "b": "1", "out": "1 (LED on)" },
+        { "a": "1", "b": "0", "out": "1 (LED on)" },
+        { "a": "1", "b": "1", "out": "0 (LED off)" }
+      ]
+    },
+    {
+      "id": "project-2",
+      "number": "Project 02",
+      "category": "outreach",
+      "categoryLabel": "Hour of Code",
+      "title": "Hour of Code School Workshop",
+      "timeframe": "SITE 1101 · Lab Project 2",
+      "role": "Workshop Facilitator & Coordinator",
+      "image": "assets/images/project-hour-of-code.svg",
+      "imageAlt": "Illustration of students collaborating around laptops with visual code blocks during an Hour of Code workshop",
+      "summary": "Planned and delivered an introductory coding workshop for local students, turning loops and conditionals into hands-on puzzles anyone could finish in one class period.",
+      "challenge": "Students arrived with very different comfort levels using computers. Instead of lecturing from the front, our team broke the room into pairs and introduced each concept through a two-minute live demo.",
+      "outcome": "Participants completed multi-step maze challenges on their own, asked questions about how games store rules, and left with certificates and self-study links.",
+      "tools": ["Workshop Planning", "Block Logic", "Pair Mentoring", "Presentation"],
+      "detailType": "session-plan",
+      "detailHeading": "60-Minute Workshop Structure",
+      "sessionSteps": [
+        { "time": "0–10 min", "activity": "Unplugged warm-up: giving step-by-step directions to navigate a taped floor grid" },
+        { "time": "10–40 min", "activity": "Guided pair exercises covering sequences, repeat loops, and simple if-else checks" },
+        { "time": "40–55 min", "activity": "Open sandbox puzzle where pairs customize their own route and test edge cases" },
+        { "time": "55–60 min", "activity": "Group reflection, Q&A, and completion certificates" }
+      ]
+    },
+    {
+      "id": "project-3",
+      "number": "Project 03",
+      "category": "robotics",
+      "categoryLabel": "Robotics",
+      "title": "Autonomous Line & Obstacle Bot",
+      "timeframe": "SITE 1101 · Lab Project 3",
+      "role": "Sensor Calibration & Control Logic",
+      "image": "assets/images/project-robotics.svg",
+      "imageAlt": "Top-down technical schematic of a two-wheeled robot following a curved path while scanning an obstacle ahead",
+      "summary": "Built and programmed a compact wheeled robot capable of tracking a dark floor line while pausing or steering around obstacles placed in its path.",
+      "challenge": "Classroom lighting changed the reflected-light readings between test runs, causing the robot to drift on sharp corners. Adding a quick calibration step before each run and slowing turn speed stabilized tracking.",
+      "outcome": "Completed full laps on the practice track without manual intervention and recorded repeatable behavior across three lighting conditions.",
+      "tools": ["Robotics Kit", "Light & Distance Sensors", "State Machine", "Calibration"],
+      "detailType": "state-rules",
+      "detailHeading": "Control Loop Decision Rules",
+      "stateRules": [
+        { "sensor": "Obstacle < 15 cm", "action": "Stop both motors, scan clear side, wait or detour" },
+        { "sensor": "Left dark / Right light", "action": "Pivot gently left to re-center over track" },
+        { "sensor": "Left light / Right dark", "action": "Pivot gently right to re-center over track" },
+        { "sensor": "Both aligned on line", "action": "Drive forward at steady calibration speed" }
+      ]
+    },
+    {
+      "id": "project-4",
+      "number": "Project 04",
+      "category": "web",
+      "categoryLabel": "Web & Systems",
+      "title": "Modular Portfolio & Circuit Resume",
+      "timeframe": "SITE 1101 · Individual Website",
+      "role": "Designer & Front-End Developer",
+      "image": "assets/images/project-portfolio-systems.svg",
+      "imageAlt": "Diagram showing modular HTML pages, CSS stylesheets, JSON profile data, and the interactive circuit resume board",
+      "summary": "Created this multi-page static portfolio with zero external libraries, separating profile content into JSON and turning my resume into a playable circuit-routing puzzle.",
+      "challenge": "Making an interactive resume that stays genuinely fun to play while remaining keyboard-accessible, responsive on small screens, and completely readable even if JavaScript is disabled.",
+      "outcome": "Built a 6x5 rotatable conduit grid using breadth-first signal tracing, backed by ARIA live announcements, reduced-motion support, and a full static resume fallback.",
+      "tools": ["HTML5", "Modular CSS", "Vanilla JavaScript", "GitHub Pages"],
+      "detailType": "architecture",
+      "detailHeading": "Project Architecture Decisions",
+      "architecturePoints": [
+        "Relative paths everywhere so the site works cleanly at both / and /SITE-1101/",
+        "Single editable data/profile.json file for personal copy, projects, and repository URL",
+        "Zero remote fonts or CDNs so every asset loads offline and reliably",
+        "Progressive enhancement with a complete static <noscript> resume view"
+      ]
+    }
+  ],
+  "resumeStations": [
+    {
+      "id": "origin",
+      "code": "N1",
+      "title": "Education & Foundations",
+      "subtitle": "Where the signal starts",
+      "period": "2026 – Present",
+      "summary": "Undergraduate Information Systems student building strong fundamentals in digital logic, structured problem solving, and version-controlled software development.",
+      "highlights": [
+        "Coursework: SITE 1101 Principles of Information Systems",
+        "Practicing clean repository organization and incremental Git commits",
+        "Replace with exact university name, expected graduation year, and academic honors"
+      ]
+    },
+    {
+      "id": "logic",
+      "code": "N2",
+      "title": "Technical Toolkit",
+      "subtitle": "Languages, logic, and workflows",
+      "period": "Core Skills",
+      "summary": "Comfortable moving from low-level truth tables to readable, semantic front-end code without relying on heavy frameworks.",
+      "highlights": [
+        "Web: Semantic HTML5, responsive CSS Grid/Flexbox, modular vanilla JavaScript",
+        "Systems: Boolean gates, breadboard wiring, sensor state machines",
+        "Workflow: Git, GitHub Pages, static debugging, keyboard & accessibility testing"
+      ]
+    },
+    {
+      "id": "outreach",
+      "code": "N3",
+      "title": "Hour of Code Outreach",
+      "subtitle": "Teaching & communication",
+      "period": "Project 02 · Community",
+      "summary": "Facilitated an introductory programming workshop for school students, breaking loops and conditionals into approachable pair exercises.",
+      "highlights": [
+        "Co-designed a 60-minute unplugged-to-laptop lesson flow",
+        "Supported beginners with debugging hints instead of giving away answers",
+        "Strengthened public speaking and clear non-technical explanations"
+      ]
+    },
+    {
+      "id": "robotics",
+      "code": "N4",
+      "title": "Hardware & Robotics Labs",
+      "subtitle": "Physical computing projects",
+      "period": "Projects 01 & 03",
+      "summary": "Built and verified breadboard logic circuits and an autonomous line-following robot with obstacle detection.",
+      "highlights": [
+        "Verified AND, OR, NOT, and XOR behavior with switches and LEDs",
+        "Calibrated light and distance sensors for varying classroom lighting",
+        "Documented repeatable testing steps and wiring checklists for team use"
+      ]
+    },
+    {
+      "id": "beacon",
+      "code": "N5",
+      "title": "Next Milestones",
+      "subtitle": "Where I am heading next",
+      "period": "2026 – 2027 Goals",
+      "summary": "Expanding from static web pages and introductory labs into data structures, small full-stack tools, and collaborative open-source coursework.",
+      "highlights": [
+        "Build accessible student utility apps backed by clean JSON and APIs",
+        "Deepen programming fluency in Python, JavaScript, and SQL",
+        "Keep every project well-documented, tested, and easy to explain line by line"
+      ]
+    }
+  ]
+}
