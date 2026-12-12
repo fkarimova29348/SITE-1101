@@ -188,8 +188,8 @@
   background: linear-gradient(180deg, var(--color-surface-alt) 0%, var(--color-bg) 100%);
 }
 
-.page-intro__inner {
-  max-width: 66ch;
+.page-intro__inner > * {
+  max-width: 62ch;
 }
 
 /* Footer */
