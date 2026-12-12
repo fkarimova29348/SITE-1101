@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 540" width="480" height="540" role="img" aria-labelledby="portrait-title portrait-desc">
+  <title id="portrait-title">Placeholder Portrait for Fatima</title>
+  <desc id="portrait-desc">An editorial studio portrait placeholder with notebook grid lines, a warm teal arch, and Fatima's initials until a real photo is added.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d9d1c3" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="480" height="540" fill="#efeae0" />
+  <rect width="480" height="540" fill="url(#grid)" />
+
+  <!-- Editorial arch frame -->
+  <path d="M 88 470 L 88 210 C 88 124 156 64 240 64 C 324 64 392 124 392 210 L 392 470 Z" fill="#0e5a5a" />
+  <path d="M 106 470 L 106 212 C 106 136 166 82 240 82 C 314 82 374 136 374 212 L 374 470 Z" fill="#146c6c" />
+
+  <!-- Subtle circuit line accent -->
+  <path d="M 40 120 H 124 M 356 120 H 440" stroke="#b04622" stroke-width="3" stroke-linecap="round" />
+  <circle cx="124" cy="120" r="6" fill="#f7f4ee" stroke="#b04622" stroke-width="3" />
+  <circle cx="356" cy="120" r="6" fill="#f7f4ee" stroke="#b04622" stroke-width="3" />
+
+  <!-- Stylized portrait silhouette -->
+  <circle cx="240" cy="212" r="56" fill="#f7f4ee" />
+  <path d="M 148 398 C 154 328 190 294 240 294 C 290 294 326 328 332 398 Z" fill="#f7f4ee" />
+  <path d="M 206 312 L 240 344 L 274 312" fill="none" stroke="#b04622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Monogram badge -->
+  <rect x="136" y="422" width="208" height="44" rx="22" fill="#f7f4ee" stroke="#d5cec2" stroke-width="2" />
+  <text x="240" y="450" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#182026">FATIMA · SITE 1101</text>
+
+  <!-- Corner label -->
+  <text x="240" y="512" text-anchor="middle" font-family="monospace" font-size="13" fill="#45515c">REPLACE WITH PERSONAL PHOTO</text>
+</svg>

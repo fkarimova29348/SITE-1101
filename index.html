@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatima — SITE 1101 Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Fatima for SITE 1101: Principles of Information Systems, featuring hardware, Hour of Code, robotics projects, and an interactive circuit resume.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">F.</span>
+        <span data-student-name>Fatima</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        data-nav-toggle
+      >Menu</button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation" data-primary-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+          <li><a class="site-nav__link" href="projects.html">Projects</a></li>
+          <li><a class="site-nav__link" href="resume.html">Interactive Resume</a></li>
+        </ul>
+        <a
+          class="site-nav__repo"
+          href="#repository-setup"
+          data-repo-link
+          aria-label="Website GitHub repository link"
+        >
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+          </svg>
+          <span>GitHub Repo</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-home-eyebrow>SITE 1101 Portfolio</span>
+          <h1 id="hero-heading" data-home-headline>
+            Hi, I'm Fatima. I learn by wiring circuits, writing clean code, and testing how systems behave.
+          </h1>
+          <p class="lead" data-home-summary>
+            I am an undergraduate student working through hardware fundamentals, introductory robotics, community coding workshops, and static web development. This site documents my coursework projects and doubles as an interactive resume.
+          </p>
+          <div class="button-row">
+            <a class="btn btn--primary" href="projects.html">Explore My Projects</a>
+            <a class="btn btn--warm" href="resume.html">Play Interactive Resume</a>
+            <a class="btn btn--secondary" href="about.html">Read My Background</a>
+          </div>
+        </div>
+
+        <figure class="portrait-frame">
+          <div class="portrait-frame__media">
+            <img
+              src="assets/images/profile-fatima.svg"
+              alt="Illustrated placeholder portrait for Fatima featuring her initials and notebook grid backdrop — replace with a personal photo"
+              width="480"
+              height="540"
+              data-profile-photo
+            >
+          </div>
+          <figcaption class="portrait-frame__caption" data-profile-caption>
+            Placeholder portrait — Fatima can replace <code>assets/images/profile-fatima.svg</code> with her own photo.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--tinted" aria-labelledby="snapshot-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Working Snapshot</span>
+            <h2 id="snapshot-heading">What I am focusing on this semester</h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card--accent-top">
+            <h3 class="stat-card__label">Current Focus</h3>
+            <p class="stat-card__value">Writing readable HTML, modular CSS, vanilla JavaScript, and clean Git commit histories.</p>
+          </article>
+          <article class="card card--accent-top">
+            <h3 class="stat-card__label">Coursework Track</h3>
+            <p class="stat-card__value">Connecting digital logic circuits, Hour of Code teaching, and autonomous robotics labs.</p>
+          </article>
+          <article class="card card--warm-top">
+            <h3 class="stat-card__label">Design Priority</h3>
+            <p class="stat-card__value">Accessible interfaces that stay usable with keyboard navigation, offline assets, and zero clutter.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Selected Work</span>
+            <h2 id="featured-heading">Core SITE 1101 projects</h2>
+            <p class="muted">Each project taught a different layer of information systems — from physical gates on a breadboard to teaching beginners and calibrating sensors.</p>
+          </div>
+          <a class="btn btn--secondary" href="projects.html">View all 4 projects</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="preview-card">
+            <div class="preview-card__media">
+              <img
+                src="assets/images/project-logic-gates.svg"
+                alt="Diagram of a breadboard logic gate circuit with switches, resistors, IC chip, and output LEDs"
+                width="640"
+                height="400"
+                loading="lazy"
+              >
+            </div>
+            <div class="preview-card__body">
+              <span class="preview-card__meta">Project 01 · Hardware &amp; Logic</span>
+              <h3>Logic Gate Breadboard Lab</h3>
+              <p>Wired AND, OR, NOT, and XOR gates on a solderless breadboard and verified every truth-table state with switches and LEDs.</p>
+              <a class="preview-card__link" href="projects.html#project-1">Inspect Project 01</a>
+            </div>
+          </article>
+
+          <article class="preview-card">
+            <div class="preview-card__media">
+              <img
+                src="assets/images/project-hour-of-code.svg"
+                alt="Illustration of students collaborating around laptops with visual code blocks during an Hour of Code workshop"
+                width="640"
+                height="400"
+                loading="lazy"
+              >
+            </div>
+            <div class="preview-card__body">
+              <span class="preview-card__meta">Project 02 · Hour of Code</span>
+              <h3>Hour of Code School Workshop</h3>
+              <p>Facilitated a 60-minute beginner coding session using unplugged grid warm-ups and pair debugging exercises.</p>
+              <a class="preview-card__link" href="projects.html#project-2">Inspect Project 02</a>
+            </div>
+          </article>
+
+          <article class="preview-card">
+            <div class="preview-card__media">
+              <img
+                src="assets/images/project-robotics.svg"
+                alt="Top-down technical schematic of a two-wheeled robot following a curved path while scanning an obstacle ahead"
+                width="640"
+                height="400"
+                loading="lazy"
+              >
+            </div>
+            <div class="preview-card__body">
+              <span class="preview-card__meta">Project 03 · Robotics</span>
+              <h3>Autonomous Line &amp; Obstacle Bot</h3>
+              <p>Calibrated reflected-light and distance sensors so a wheeled robot could track curves and stop safely before obstacles.</p>
+              <a class="preview-card__link" href="projects.html#project-3">Inspect Project 03</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" aria-labelledby="resume-cta-heading">
+      <div class="container">
+        <div class="callout">
+          <div class="callout__body">
+            <span class="eyebrow">Interactive Bonus Page</span>
+            <h2 id="resume-cta-heading">Route the circuit to unlock my resume</h2>
+            <p class="muted">
+              Instead of a static bullet list, my resume page is a playable 6&times;5 Circuit Switchboard. Rotate wire tiles using your mouse or keyboard to power five resume stations — or switch to the full linear view at any time.
+            </p>
+          </div>
+          <div class="button-row" style="margin-top: 0;">
+            <a class="btn btn--warm" href="resume.html">Open Circuit Switchboard</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="repository-setup">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <p class="brand" style="margin-bottom: var(--space-3);">
+            <span class="brand__mark" aria-hidden="true">F.</span>
+            <span data-student-name>Fatima</span>
+          </p>
+          <p class="muted" data-site-tagline>
+            Undergraduate student studying Information Systems and building clear, dependable systems from logic gates up to the web.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__title">Pages</h2>
+          <ul class="site-footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Interactive Resume</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__title">Source &amp; Configuration</h2>
+          <p style="margin-bottom: var(--space-3);">
+            <a class="repo-icon-link" href="#repository-setup" data-repo-link>
+              <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+              </svg>
+              <span>Website GitHub Repository</span>
+            </a>
+          </p>
+          <p class="repo-note-box" data-repo-status>
+            Repository link placeholder: set <code>site.repositoryUrl</code> in <code>data/profile.json</code> to point all GitHub icons to your live repository.
+          </p>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span data-site-course>SITE 1101: Principles of Information Systems</span>
+        <span>Built with semantic HTML, modular CSS, and vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+  <script src="js/data-loader.js" defer></script>
+</body>
+</html>
