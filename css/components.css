@@ -217,6 +217,15 @@
   max-width: 56ch;
 }
 
+.callout__actions {
+  margin-top: 0;
+}
+
+.not-found-card {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
 /* Timeline (About page) */
 .timeline {
   list-style: none;
@@ -245,13 +254,17 @@
   margin-bottom: var(--space-1);
 }
 
-/* Filter bar (Projects page) */
+/* Filter bar (Projects page) — shown only when JS enhances filtering */
 .filter-bar {
-  display: flex;
+  display: none;
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-2);
   margin-bottom: var(--space-6);
+}
+
+html.js-enhanced .filter-bar {
+  display: flex;
 }
 
 .filter-btn {

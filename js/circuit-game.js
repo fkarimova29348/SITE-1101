@@ -727,12 +727,52 @@
     });
   }
 
+  function renderLinearResume() {
+    if (!linearSectionEl) {
+      return;
+    }
+    var gridEl = linearSectionEl.querySelector(".linear-resume__grid");
+    if (!gridEl) {
+      return;
+    }
+
+    gridEl.innerHTML = "";
+    state.stations.forEach(function addCard(station) {
+      var article = document.createElement("article");
+      article.className = "resume-card";
+
+      var meta = document.createElement("div");
+      meta.className = "resume-card__meta";
+      meta.textContent = station.code + " · " + station.period;
+
+      var title = document.createElement("h3");
+      title.textContent = station.title;
+
+      var summary = document.createElement("p");
+      summary.textContent = station.summary;
+
+      var list = document.createElement("ul");
+      station.highlights.forEach(function addBullet(text) {
+        var li = document.createElement("li");
+        li.textContent = text;
+        list.appendChild(li);
+      });
+
+      article.appendChild(meta);
+      article.appendChild(title);
+      article.appendChild(summary);
+      article.appendChild(list);
+      gridEl.appendChild(article);
+    });
+  }
+
   function applyStationsFromProfile(data) {
     if (!data || !Array.isArray(data.resumeStations) || data.resumeStations.length === 0) {
       return;
     }
     state.stations = data.resumeStations;
     renderDossier();
+    renderLinearResume();
   }
 
   document.addEventListener("profile:loaded", function onProfileLoaded(event) {

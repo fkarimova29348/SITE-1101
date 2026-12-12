@@ -238,6 +238,11 @@
   text-decoration: underline;
 }
 
+.site-footer__brand,
+.site-footer__repo-line {
+  margin-bottom: var(--space-3);
+}
+
 .site-footer__bottom {
   margin-top: var(--space-6);
   padding-top: var(--space-4);
