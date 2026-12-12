@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="pony-star-title">
+  <title id="pony-star-title">Original pastel lavender pony surrounded by golden stars</title>
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3ecff" />
+      <stop offset="100%" stop-color="#fff8d6" />
+    </linearGradient>
+    <linearGradient id="mane2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe066" />
+      <stop offset="55%" stop-color="#87d8ff" />
+      <stop offset="100%" stop-color="#ff9ecf" />
+    </linearGradient>
+  </defs>
+
+  <rect width="240" height="240" rx="32" fill="url(#sky2)" />
+
+  <!-- Twinkling stars -->
+  <path d="M52 40 L56 50 L66 54 L56 58 L52 68 L48 58 L38 54 L48 50 Z" fill="#ffd95a" stroke="#6c4b8f" stroke-width="1.5" stroke-linejoin="round" />
+  <path d="M192 48 L195 55 L202 58 L195 61 L192 68 L189 61 L182 58 L189 55 Z" fill="#87d8ff" />
+  <path d="M40 120 L42.5 126 L48.5 128.5 L42.5 131 L40 137 L37.5 131 L31.5 128.5 L37.5 126 Z" fill="#ff9ecf" />
+
+  <!-- Soft meadow cloud -->
+  <ellipse cx="120" cy="196" rx="84" ry="20" fill="#ffffff" stroke="#dfd3f5" stroke-width="2" />
+
+  <!-- Wavy star tail -->
+  <path d="M72 132 C42 118, 34 156, 56 170 C68 176, 82 166, 84 148 Z" fill="url(#mane2)" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Back legs -->
+  <rect x="84" y="148" width="16" height="38" rx="8" fill="#d8c4ff" stroke="#5b3f75" stroke-width="3" />
+  <rect x="134" y="148" width="16" height="38" rx="8" fill="#d8c4ff" stroke="#5b3f75" stroke-width="3" />
+
+  <!-- Pony body -->
+  <ellipse cx="118" cy="138" rx="42" ry="26" fill="#e9deff" stroke="#5b3f75" stroke-width="3" />
+
+  <!-- Little star badge on saddle blanket -->
+  <path d="M116 127 L119 134 L126 136 L119 139 L116 146 L113 139 L106 136 L113 134 Z" fill="#ffe066" stroke="#5b3f75" stroke-width="1.5" stroke-linejoin="round" />
+
+  <!-- Front legs -->
+  <rect x="96" y="150" width="16" height="38" rx="8" fill="#e9deff" stroke="#5b3f75" stroke-width="3" />
+  <rect x="144" y="150" width="16" height="38" rx="8" fill="#e9deff" stroke="#5b3f75" stroke-width="3" />
+  <rect x="96" y="178" width="16" height="10" rx="5" fill="#ffe066" stroke="#5b3f75" stroke-width="2.5" />
+  <rect x="144" y="178" width="16" height="10" rx="5" fill="#ffe066" stroke="#5b3f75" stroke-width="2.5" />
+
+  <!-- Neck & Mane -->
+  <path d="M138 124 C144 102, 152 94, 166 94 L168 124 Z" fill="#e9deff" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+  <path d="M134 90 C112 96, 110 126, 132 134 C144 136, 152 118, 150 98 Z" fill="url(#mane2)" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Cute star horn? Keep it a pure cute pony with star headband! -->
+  <path d="M144 76 L151 54 L164 74 Z" fill="#e9deff" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+  <path d="M149 72 L152 60 L159 71 Z" fill="#ffb8dc" />
+
+  <!-- Head & snout -->
+  <circle cx="162" cy="96" r="24" fill="#e9deff" stroke="#5b3f75" stroke-width="3" />
+  <ellipse cx="182" cy="102" rx="14" ry="11" fill="#e9deff" stroke="#5b3f75" stroke-width="3" />
+  <rect x="158" y="88" width="24" height="22" rx="8" fill="#e9deff" />
+
+  <!-- Forelock -->
+  <path d="M146 76 C158 60, 178 66, 180 84 C168 80, 156 84, 146 92 Z" fill="url(#mane2)" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Happy eye & smile -->
+  <path d="M160 94 Q166 87 172 94" fill="none" stroke="#3b2654" stroke-width="3.2" stroke-linecap="round" />
+  <ellipse cx="174" cy="103" rx="5.5" ry="3.2" fill="#ff9ecf" opacity="0.6" />
+  <path d="M180 106 Q185 110 190 106" fill="none" stroke="#5b3f75" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="188" cy="98" r="1.5" fill="#5b3f75" />
+</svg>

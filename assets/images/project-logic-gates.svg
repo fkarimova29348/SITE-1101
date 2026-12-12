@@ -1,63 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="p1-title p1-desc">
-  <title id="p1-title">Project 1: Logic Gate Breadboard Lab Diagram</title>
-  <desc id="p1-desc">Schematic of a breadboard with power rails, two input switches, a logic IC chip, resistors, and two output LEDs showing signal states.</desc>
+  <title id="p1-title">Logic Gate Breadboard Lab</title>
+  <desc id="p1-desc">Pastel illustration of a breadboard logic gate circuit with switches, a logic chip, and a glowing LED.</desc>
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffeaf4" />
+      <stop offset="50%" stop-color="#f3ecff" />
+      <stop offset="100%" stop-color="#e3f4ff" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg1)" />
+  <path d="M590 36 L593 44 L601 47 L593 50 L590 58 L587 50 L579 47 L587 44 Z" fill="#ffd95a" />
+  <path d="M44 352 L46.5 358 L52.5 360.5 L46.5 363 L44 369 L41.5 363 L35.5 360.5 L41.5 358 Z" fill="#ff9ecf" />
 
-  <rect width="640" height="400" fill="#efeae0" />
   <!-- Breadboard base -->
-  <rect x="48" y="48" width="544" height="292" rx="16" fill="#ffffff" stroke="#c8c0b2" stroke-width="2" />
+  <rect x="52" y="52" width="536" height="296" rx="24" fill="#ffffff" stroke="#d5c0ef" stroke-width="3" />
 
-  <!-- Power rails -->
-  <line x1="76" y1="80" x2="564" y2="80" stroke="#b04622" stroke-width="3" />
-  <line x1="76" y1="98" x2="564" y2="98" stroke="#0e5a5a" stroke-width="3" />
-  <text x="80" y="72" font-family="monospace" font-size="12" font-weight="700" fill="#b04622">+5V RAIL</text>
-  <text x="518" y="114" font-family="monospace" font-size="12" font-weight="700" fill="#0e5a5a">GND</text>
+  <!-- Rainbow power rails -->
+  <line x1="84" y1="86" x2="556" y2="86" stroke="#ff85c0" stroke-width="4" stroke-linecap="round" />
+  <line x1="84" y1="104" x2="556" y2="104" stroke="#7cc8ff" stroke-width="4" stroke-linecap="round" />
+  <text x="88" y="76" font-family="monospace" font-size="12" font-weight="700" fill="#a83279">+5V</text>
+  <text x="524" y="122" font-family="monospace" font-size="12" font-weight="700" fill="#2d6da8">GND</text>
 
   <!-- Center trench -->
-  <rect x="76" y="190" width="488" height="16" rx="4" fill="#efeae0" />
+  <rect x="84" y="192" width="472" height="16" rx="8" fill="#f3ecff" />
 
   <!-- Input switches -->
-  <rect x="92" y="132" width="78" height="44" rx="8" fill="#f7f4ee" stroke="#182026" stroke-width="2" />
-  <text x="131" y="159" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#182026">IN A = 1</text>
+  <rect x="96" y="134" width="84" height="46" rx="14" fill="#ffeaf4" stroke="#9c2d7c" stroke-width="2.5" />
+  <text x="138" y="162" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#3b2654">IN A = 1</text>
 
-  <rect x="92" y="224" width="78" height="44" rx="8" fill="#f7f4ee" stroke="#182026" stroke-width="2" />
-  <text x="131" y="251" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#182026">IN B = 0</text>
+  <rect x="96" y="224" width="84" height="46" rx="14" fill="#e3f4ff" stroke="#3b7dc4" stroke-width="2.5" />
+  <text x="138" y="252" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#3b2654">IN B = 0</text>
 
-  <!-- Wires from switches to IC -->
-  <path d="M 170 154 H 254" stroke="#b04622" stroke-width="4" stroke-linecap="round" />
-  <path d="M 170 246 H 254" stroke="#45515c" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 5" />
+  <!-- Wires -->
+  <path d="M 180 157 H 254" stroke="#ff85c0" stroke-width="5" stroke-linecap="round" />
+  <path d="M 180 247 H 254" stroke="#7cc8ff" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 6" />
 
-  <!-- Logic IC chip straddling trench -->
-  <rect x="254" y="134" width="136" height="128" rx="10" fill="#182026" />
-  <path d="M 254 188 a 12 12 0 0 1 0 20" fill="#efeae0" />
-  <text x="322" y="192" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#f7f4ee">74HC86</text>
-  <text x="322" y="214" text-anchor="middle" font-family="monospace" font-size="12" fill="#9bd2cc">QUAD XOR</text>
+  <!-- Logic IC chip -->
+  <rect x="254" y="136" width="136" height="128" rx="18" fill="#5e3a87" />
+  <path d="M 254 190 a 12 12 0 0 1 0 20" fill="#f3ecff" />
+  <text x="322" y="194" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">74HC86</text>
+  <text x="322" y="216" text-anchor="middle" font-family="monospace" font-size="12" fill="#ffe57f">LOGIC GATE</text>
 
   <!-- IC pins -->
-  <g fill="#9e9689">
-    <rect x="272" y="124" width="10" height="10" />
-    <rect x="302" y="124" width="10" height="10" />
-    <rect x="332" y="124" width="10" height="10" />
-    <rect x="362" y="124" width="10" height="10" />
-    <rect x="272" y="262" width="10" height="10" />
-    <rect x="302" y="262" width="10" height="10" />
-    <rect x="332" y="262" width="10" height="10" />
-    <rect x="362" y="262" width="10" height="10" />
+  <g fill="#c3a6ff">
+    <rect x="272" y="126" width="10" height="10" rx="3" />
+    <rect x="302" y="126" width="10" height="10" rx="3" />
+    <rect x="332" y="126" width="10" height="10" rx="3" />
+    <rect x="362" y="126" width="10" height="10" rx="3" />
+    <rect x="272" y="264" width="10" height="10" rx="3" />
+    <rect x="302" y="264" width="10" height="10" rx="3" />
+    <rect x="332" y="264" width="10" height="10" rx="3" />
+    <rect x="362" y="264" width="10" height="10" rx="3" />
   </g>
 
-  <!-- Output trace through resistor to LED -->
-  <path d="M 390 198 H 434" stroke="#0e6f65" stroke-width="4" stroke-linecap="round" />
-  <rect x="434" y="188" width="44" height="20" rx="5" fill="#e6dfd1" stroke="#45515c" stroke-width="2" />
-  <line x1="444" y1="188" x2="444" y2="208" stroke="#b04622" stroke-width="3" />
-  <line x1="456" y1="188" x2="456" y2="208" stroke="#182026" stroke-width="3" />
-  <line x1="468" y1="188" x2="468" y2="208" stroke="#0e5a5a" stroke-width="3" />
-  <path d="M 478 198 H 504" stroke="#0e6f65" stroke-width="4" stroke-linecap="round" />
+  <!-- Output trace & LED -->
+  <path d="M 390 200 H 434" stroke="#68cfa8" stroke-width="5" stroke-linecap="round" />
+  <rect x="434" y="190" width="44" height="20" rx="8" fill="#fff5cc" stroke="#5b3f75" stroke-width="2" />
+  <line x1="444" y1="190" x2="444" y2="210" stroke="#ff85c0" stroke-width="3" />
+  <line x1="456" y1="190" x2="456" y2="210" stroke="#9b72cf" stroke-width="3" />
+  <line x1="468" y1="190" x2="468" y2="210" stroke="#6ec5ff" stroke-width="3" />
+  <path d="M 478 200 H 504" stroke="#68cfa8" stroke-width="5" stroke-linecap="round" />
 
-  <!-- Output LED lit -->
-  <circle cx="526" cy="198" r="24" fill="#0e6f65" opacity="0.2" />
-  <circle cx="526" cy="198" r="14" fill="#0e6f65" stroke="#182026" stroke-width="2" />
-  <circle cx="521" cy="193" r="4" fill="#ffffff" opacity="0.8" />
-  <text x="526" y="242" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#0e5a5a">OUT = 1</text>
-
-  <!-- Bottom label -->
-  <text x="320" y="374" text-anchor="middle" font-family="monospace" font-size="13" fill="#45515c">PROJECT 01 · BREADBOARD BOOLEAN LOGIC VERIFICATION</text>
+  <circle cx="526" cy="200" r="28" fill="#ffe57f" opacity="0.45" />
+  <circle cx="526" cy="200" r="15" fill="#ffd447" stroke="#5b3f75" stroke-width="2.5" />
+  <circle cx="521" cy="195" r="4" fill="#ffffff" />
+  <text x="526" y="246" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#5b3f75">LED ON!</text>
 </svg>

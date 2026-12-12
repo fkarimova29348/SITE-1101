@@ -1,4 +1,4 @@
-/* Styles for the Circuit Switchboard interactive gamified resume */
+/* Styles for the Circuit Switchboard interactive gamified resume (rainbow pony twilight theme) */
 
 /* Hide interactive game shell until JS enhances the page; <noscript> renders static resume */
 .game-shell {
@@ -18,8 +18,8 @@ html.js-enhanced .game-shell {
   padding: var(--space-4);
   margin-bottom: var(--space-5);
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
 }
 
@@ -27,16 +27,16 @@ html.js-enhanced .game-shell {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--space-2);
 }
 
 .game-stat {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.35rem 0.75rem;
-  background: var(--color-surface-alt);
-  border: 1px solid var(--color-border);
+  padding: 0.4rem 0.9rem;
+  background: var(--color-lavender-soft);
+  border: 1.5px solid var(--color-border-strong);
   border-radius: var(--radius-pill);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
@@ -45,9 +45,9 @@ html.js-enhanced .game-shell {
 }
 
 .game-stat--powered {
-  background: var(--color-accent-soft);
-  border-color: #9ec9c4;
-  color: var(--color-accent-strong);
+  background: var(--color-pink-soft);
+  border-color: #f0a4cb;
+  color: var(--color-warm-strong);
 }
 
 .game-actions {
@@ -65,11 +65,21 @@ html.js-enhanced .game-shell {
 
 /* Circuit Board container */
 .board-panel {
+  position: relative;
+  overflow: hidden;
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border: 2px solid var(--color-border);
   border-radius: var(--radius-lg);
   padding: var(--space-5);
   box-shadow: var(--shadow-md);
+}
+
+.board-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: var(--rainbow-gradient);
 }
 
 .board-panel__header {
@@ -87,15 +97,15 @@ html.js-enhanced .game-shell {
   margin: 0;
 }
 
-/* 6 columns x 5 rows responsive grid */
+/* 6 columns x 5 rows responsive twilight-starry grid */
 .circuit-board {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 6px;
   padding: 10px;
-  background-color: #202a2e;
+  background: linear-gradient(135deg, #2d2047 0%, #372557 100%);
   border-radius: var(--radius-md);
-  border: 2px solid #141c1f;
+  border: 2px solid #553b82;
   user-select: none;
 }
 
@@ -105,10 +115,10 @@ html.js-enhanced .game-shell {
   width: 100%;
   min-width: 0;
   padding: 0;
-  border-radius: 8px;
-  border: 1.5px solid #314147;
-  background: #28353a;
-  color: #f7f4ee;
+  border-radius: 12px;
+  border: 1.5px solid #503a78;
+  background: #3a2a59;
+  color: #ffffff;
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -118,8 +128,8 @@ html.js-enhanced .game-shell {
 }
 
 .circuit-cell--empty {
-  background: #222d31;
-  border-color: #2a373c;
+  background: #2f224a;
+  border-color: #3f2f60;
   pointer-events: none;
 }
 
@@ -128,7 +138,7 @@ html.js-enhanced .game-shell {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #35444a;
+  background: #5c4685;
 }
 
 .circuit-cell--conduit,
@@ -138,43 +148,43 @@ html.js-enhanced .game-shell {
 }
 
 .circuit-cell--conduit:hover {
-  border-color: #9ec9c4;
-  background: #2f3f45;
+  border-color: #c3a6ff;
+  background: #48346e;
 }
 
 .circuit-cell--powered {
-  border-color: #4dc0b2;
-  background: #1a3f3d;
-  box-shadow: inset 0 0 0 1px rgba(77, 192, 178, 0.35);
+  border-color: #84e3d2;
+  background: #255764;
+  box-shadow: inset 0 0 0 1px rgba(132, 227, 210, 0.45);
 }
 
 .circuit-cell--source {
-  border-color: #e48358;
-  background: #40261d;
+  border-color: #ff9ecf;
+  background: #612952;
   cursor: default;
 }
 
 .circuit-cell--station {
-  border-color: #7c8f96;
-  background: #2b3940;
+  border-color: #9e87c7;
+  background: #443168;
 }
 
 .circuit-cell--station.circuit-cell--powered {
-  border-color: #5ee0cf;
-  background: #0e5a5a;
+  border-color: #ffe57f;
+  background: #6b3591;
 }
 
 .circuit-cell--selected {
-  box-shadow: 0 0 0 3px #f3b562;
+  box-shadow: 0 0 0 3px #ffe57f;
 }
 
 .circuit-cell--hint {
-  border-color: #f3b562;
-  box-shadow: 0 0 0 3px rgba(243, 181, 98, 0.75);
+  border-color: #ffe57f;
+  box-shadow: 0 0 0 3px rgba(255, 229, 127, 0.85);
 }
 
 .circuit-cell:focus-visible {
-  outline: 3px solid #f3b562;
+  outline: 3px solid #ffe57f;
   outline-offset: 2px;
   z-index: 2;
 }
@@ -199,10 +209,10 @@ html.js-enhanced .game-shell {
   font-size: 0.65rem;
   font-weight: 700;
   line-height: 1;
-  color: #f7f4ee;
-  background: rgba(20, 28, 31, 0.75);
-  padding: 2px 4px;
-  border-radius: 4px;
+  color: #ffffff;
+  background: rgba(34, 21, 56, 0.85);
+  padding: 2px 5px;
+  border-radius: 6px;
   pointer-events: none;
 }
 
@@ -222,31 +232,41 @@ html.js-enhanced .game-shell {
 }
 
 .board-legend__swatch {
-  width: 0.85rem;
-  height: 0.85rem;
-  border-radius: 3px;
-  border: 1px solid rgba(24, 32, 38, 0.25);
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 50%;
+  border: 1.5px solid rgba(43, 29, 66, 0.25);
 }
 
 .board-legend__swatch--source {
-  background: #d97a54;
+  background: #ff8ec7;
 }
 
 .board-legend__swatch--powered {
-  background: #2cb5a5;
+  background: #6de0ce;
 }
 
 .board-legend__swatch--idle {
-  background: #6c7c82;
+  background: #9b8cb8;
 }
 
 /* Station Dossier Panel */
 .dossier-panel {
+  position: relative;
+  overflow: hidden;
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border: 2px solid var(--color-border);
   border-radius: var(--radius-lg);
   padding: var(--space-5);
   box-shadow: var(--shadow-md);
+}
+
+.dossier-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: var(--rainbow-gradient);
 }
 
 .station-tabs {
@@ -260,10 +280,10 @@ html.js-enhanced .game-shell {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  padding: 0.38rem 0.7rem;
+  padding: 0.4rem 0.8rem;
   border-radius: var(--radius-pill);
-  border: 1.5px solid var(--color-border-strong);
-  background: var(--color-bg);
+  border: 2px solid var(--color-border-strong);
+  background: var(--color-lavender-soft);
   color: var(--color-ink);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
@@ -273,27 +293,27 @@ html.js-enhanced .game-shell {
 
 .station-pill--powered {
   border-color: var(--color-accent);
-  background: var(--color-accent-soft);
+  background: var(--color-sky-soft);
   color: var(--color-accent-strong);
 }
 
 .station-pill[aria-pressed="true"] {
-  background: var(--color-ink);
-  border-color: var(--color-ink);
+  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-warm) 100%);
+  border-color: transparent;
   color: var(--color-ink-inverse);
 }
 
 .dossier-card {
   padding: var(--space-4);
-  background: var(--color-bg);
-  border: 1px solid var(--color-border);
+  background: var(--color-lavender-soft);
+  border: 2px solid var(--color-border);
   border-radius: var(--radius-md);
 }
 
 .dossier-card__status {
   display: inline-block;
   margin-bottom: var(--space-2);
-  padding: 0.2rem 0.6rem;
+  padding: 0.22rem 0.7rem;
   border-radius: var(--radius-pill);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
@@ -301,26 +321,26 @@ html.js-enhanced .game-shell {
 }
 
 .dossier-card__status--online {
-  background: var(--color-accent-soft);
-  color: var(--color-accent-strong);
+  background: var(--color-sky);
+  color: #1f4c75;
 }
 
 .dossier-card__status--offline {
-  background: var(--color-warm-soft);
-  color: #8f3618;
+  background: var(--color-pink);
+  color: var(--color-warm-strong);
 }
 
 .dossier-complete-banner {
   margin-top: var(--space-4);
   padding: var(--space-4);
   border-radius: var(--radius-md);
-  background: var(--color-accent-soft);
-  border: 1.5px solid var(--color-accent);
-  color: var(--color-accent-strong);
-  font-weight: 600;
+  background: var(--color-yellow-soft);
+  border: 2px solid #e6be4c;
+  color: var(--color-ink);
+  font-weight: 700;
 }
 
-/* Full Linear Resume section (always available below when toggled, and primary in noscript) */
+/* Full Linear Resume section */
 .linear-resume {
   margin-top: var(--space-6);
 }
@@ -333,10 +353,11 @@ html.js-enhanced .game-shell {
 
 .resume-card {
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-left: 4px solid var(--color-accent);
-  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  border-left: 6px solid #ff9ecf;
+  border-radius: var(--radius-lg);
   padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
 }
 
 .resume-card__meta {

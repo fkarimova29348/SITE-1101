@@ -305,15 +305,15 @@
   }
 
   function buildTileSvg(cell, isPowered) {
-    var wireColor = isPowered ? "#4de0cd" : "#7e9198";
-    var centerColor = isPowered ? "#d9fff9" : "#9db0b7";
+    var wireColor = isPowered ? "#6de0ce" : "#9b8cb8";
+    var centerColor = isPowered ? "#fff5b8" : "#c5b6e0";
 
     if (cell.kind === "source") {
       return (
         '<svg class="circuit-cell__svg" viewBox="0 0 64 64" aria-hidden="true">' +
-        '<line x1="34" y1="32" x2="64" y2="32" stroke="#f0956b" stroke-width="8" stroke-linecap="round" />' +
-        '<rect x="10" y="14" width="32" height="36" rx="8" fill="#d97a54" stroke="#f7f4ee" stroke-width="2.5" />' +
-        '<path d="M27 22 L20 34 H26 L24 43 L33 30 H27 Z" fill="#182026" />' +
+        '<line x1="34" y1="32" x2="64" y2="32" stroke="#ff9ecf" stroke-width="8" stroke-linecap="round" />' +
+        '<rect x="10" y="14" width="32" height="36" rx="10" fill="#ff8ec7" stroke="#ffffff" stroke-width="2.5" />' +
+        '<path d="M27 22 L20 34 H26 L24 43 L33 30 H27 Z" fill="#2b1d42" />' +
         "</svg>"
       );
     }
@@ -326,13 +326,13 @@
       if (portDir === 2) portLine = '<line x1="32" y1="46" x2="32" y2="64" stroke="' + wireColor + '" stroke-width="8" />';
       if (portDir === 3) portLine = '<line x1="0" y1="32" x2="18" y2="32" stroke="' + wireColor + '" stroke-width="8" />';
 
-      var nodeFill = isPowered ? "#4de0cd" : "#445861";
-      var ringStroke = isPowered ? "#ffffff" : "#8ea2aa";
+      var nodeFill = isPowered ? "#ffe57f" : "#5e4985";
+      var ringStroke = isPowered ? "#ffffff" : "#b5a4d6";
       return (
         '<svg class="circuit-cell__svg" viewBox="0 0 64 64" aria-hidden="true">' +
         portLine +
         '<circle cx="32" cy="32" r="16" fill="' + nodeFill + '" stroke="' + ringStroke + '" stroke-width="3" />' +
-        '<circle cx="32" cy="32" r="6" fill="' + (isPowered ? "#0e5a5a" : "#222d31") + '" />' +
+        '<circle cx="32" cy="32" r="6" fill="' + (isPowered ? "#7f359e" : "#2f224a") + '" />' +
         "</svg>"
       );
     }

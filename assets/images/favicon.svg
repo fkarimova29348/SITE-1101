@@ -1,5 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="14" fill="#0e5a5a" />
-  <path d="M18 18h28v7H26v8h16v7H26v12h-8V18z" fill="#f7f4ee" />
-  <circle cx="46" cy="46" r="5" fill="#d97a54" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Rainbow star emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd6eb" />
+      <stop offset="50%" stop-color="#e9deff" />
+      <stop offset="100%" stop-color="#d6f0ff" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#bg)" />
+  <!-- Pastel rainbow arcs -->
+  <path d="M10 46 A22 22 0 0 1 54 46" fill="none" stroke="#ff8ec7" stroke-width="4.5" stroke-linecap="round" />
+  <path d="M15 46 A17 17 0 0 1 49 46" fill="none" stroke="#ffe066" stroke-width="4.5" stroke-linecap="round" />
+  <path d="M20 46 A12 12 0 0 1 44 46" fill="none" stroke="#7cc8ff" stroke-width="4.5" stroke-linecap="round" />
+  <!-- Fluffy clouds -->
+  <g fill="#ffffff">
+    <circle cx="15" cy="46" r="6" />
+    <circle cx="22" cy="47" r="5" />
+    <circle cx="49" cy="46" r="6" />
+    <circle cx="42" cy="47" r="5" />
+  </g>
+  <!-- Twinkling star -->
+  <path d="M32 10 L34.6 17.4 L42 20 L34.6 22.6 L32 30 L29.4 22.6 L22 20 L29.4 17.4 Z" fill="#ffd95a" stroke="#6d438c" stroke-width="1.5" stroke-linejoin="round" />
 </svg>

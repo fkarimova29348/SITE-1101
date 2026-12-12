@@ -1,31 +1,62 @@
-/* Design tokens: warm editorial paper palette, high-contrast inks, offline system fonts */
+/* Design tokens: cheerful pastel rainbow pony palette, high-contrast inks, rounded cards, offline system fonts */
 :root {
-  /* Colors */
-  --color-bg: #f7f4ee;
-  --color-surface: #ffffff;
-  --color-surface-alt: #efeae0;
-  --color-surface-deep: #e6dfd1;
+  /* Pastel palette */
+  --color-pink: #ffd6eb;
+  --color-pink-soft: #fff2f8;
+  --color-lavender: #e9deff;
+  --color-lavender-soft: #f5f0ff;
+  --color-sky: #d6f0ff;
+  --color-sky-soft: #eef8ff;
+  --color-yellow: #ffe57f;
+  --color-yellow-soft: #fff9db;
 
-  --color-ink: #182026;
-  --color-ink-muted: #45515c;
+  /* Core surfaces */
+  --color-bg: #fff9fd;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f7f1ff;
+  --color-surface-deep: #ece2ff;
+
+  /* Accessible high-contrast inks */
+  --color-ink: #2b1d42;
+  --color-ink-muted: #56456e;
   --color-ink-inverse: #ffffff;
 
-  --color-accent: #0e5a5a;
-  --color-accent-strong: #0a4444;
-  --color-accent-soft: #e0f0ee;
+  /* Primary & playful accents (WCAG AA+ contrast with white text) */
+  --color-accent: #7f359e;
+  --color-accent-strong: #62247d;
+  --color-accent-soft: #f1e4ff;
 
-  --color-warm: #b04622;
-  --color-warm-soft: #faeae3;
+  --color-warm: #c43679;
+  --color-warm-strong: #9f255f;
+  --color-warm-soft: #ffe8f3;
 
-  --color-signal: #0e6f65;
-  --color-signal-glow: rgba(14, 111, 101, 0.18);
-  --color-wire-idle: #8c867a;
+  --color-signal: #238c82;
+  --color-signal-glow: rgba(94, 224, 207, 0.28);
+  --color-wire-idle: #9b8cb8;
 
-  --color-border: #d5cec2;
-  --color-border-strong: #9e9689;
+  --color-border: #e3d5f5;
+  --color-border-strong: #bfa8e0;
+
+  /* Rainbow accent gradients */
+  --rainbow-gradient: linear-gradient(
+    90deg,
+    #ff8ec7 0%,
+    #ffc285 22%,
+    #ffe57f 44%,
+    #86e3c2 64%,
+    #84d2ff 82%,
+    #c3a6ff 100%
+  );
+  --sky-gradient: linear-gradient(
+    135deg,
+    #eef8ff 0%,
+    #f6f0ff 48%,
+    #fff0f7 82%,
+    #fffbe2 100%
+  );
 
   /* Typography — local system stacks only (no remote font requests) */
-  --font-display: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+  --font-display: ui-rounded, "Trebuchet MS", "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
 
@@ -33,10 +64,10 @@
   --text-xs: 0.8125rem;
   --text-sm: 0.9375rem;
   --text-base: 1.03125rem;
-  --text-lg: 1.1875rem;
-  --text-xl: clamp(1.35rem, 2.2vw, 1.65rem);
-  --text-2xl: clamp(1.75rem, 3.2vw, 2.35rem);
-  --text-3xl: clamp(2.1rem, 4.4vw, 3.1rem);
+  --text-lg: 1.15rem;
+  --text-xl: clamp(1.3rem, 2.2vw, 1.6rem);
+  --text-2xl: clamp(1.65rem, 3vw, 2.25rem);
+  --text-3xl: clamp(2.05rem, 4.2vw, 3rem);
 
   /* Spacing */
   --space-1: 0.25rem;
@@ -48,22 +79,22 @@
   --space-7: 3rem;
   --space-8: 4.5rem;
 
-  /* Radii & borders */
-  --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-lg: 18px;
+  /* Rounded radii */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
   --radius-pill: 999px;
 
-  /* Elevation */
-  --shadow-sm: 0 1px 2px rgba(24, 32, 38, 0.06);
-  --shadow-md: 0 8px 24px rgba(24, 32, 38, 0.08);
+  /* Soft dreamy elevation */
+  --shadow-sm: 0 4px 12px rgba(105, 67, 152, 0.08);
+  --shadow-md: 0 12px 28px rgba(105, 67, 152, 0.12);
 
   /* Layout */
   --container-max: 68rem;
-  --header-height: 4.25rem;
+  --header-height: 4.5rem;
 
   /* Motion */
-  --duration-fast: 150ms;
-  --duration-base: 240ms;
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
   --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
 }

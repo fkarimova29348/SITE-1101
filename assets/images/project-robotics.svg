@@ -1,41 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="p3-title p3-desc">
-  <title id="p3-title">Project 3: Autonomous Line and Obstacle Robot Diagram</title>
-  <desc id="p3-desc">Top-down schematic showing a wheeled robot following a curved dark track while its front ultrasonic sensor scans an obstacle ahead.</desc>
-
-  <rect width="640" height="400" fill="#efeae0" />
-  <rect x="44" y="42" width="552" height="298" rx="16" fill="#ffffff" stroke="#c8c0b2" stroke-width="2" />
+  <title id="p3-title">Autonomous Line and Obstacle Bot</title>
+  <desc id="p3-desc">Pastel illustration of a cute wheeled robot following a curved line while scanning an obstacle ahead.</desc>
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3ecff" />
+      <stop offset="55%" stop-color="#e3f4ff" />
+      <stop offset="100%" stop-color="#fff8d6" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg3)" />
+  <rect x="44" y="46" width="552" height="308" rx="24" fill="#ffffff" stroke="#d5c0ef" stroke-width="3" />
 
   <!-- Curved floor track -->
-  <path d="M 76 286 C 170 286, 210 132, 340 132 C 450 132, 470 248, 566 248" fill="none" stroke="#182026" stroke-width="18" stroke-linecap="round" />
-  <path d="M 76 286 C 170 286, 210 132, 340 132 C 450 132, 470 248, 566 248" fill="none" stroke="#f7f4ee" stroke-width="2" stroke-dasharray="10 10" />
+  <path d="M 76 292 C 170 292, 210 138, 340 138 C 450 138, 470 254, 566 254" fill="none" stroke="#5e3a87" stroke-width="18" stroke-linecap="round" />
+  <path d="M 76 292 C 170 292, 210 138, 340 138 C 450 138, 470 254, 566 254" fill="none" stroke="#ffe57f" stroke-width="2.5" stroke-dasharray="10 10" />
 
   <!-- Ultrasonic scan cone -->
-  <path d="M 322 132 L 424 92 A 108 108 0 0 1 424 172 Z" fill="#0e6f65" opacity="0.16" />
-  <path d="M 358 118 A 40 40 0 0 1 358 146" fill="none" stroke="#0e6f65" stroke-width="2.5" />
-  <path d="M 384 108 A 68 68 0 0 1 384 156" fill="none" stroke="#0e6f65" stroke-width="2.5" stroke-dasharray="5 5" />
+  <path d="M 322 138 L 424 98 A 108 108 0 0 1 424 178 Z" fill="#87d8ff" opacity="0.3" />
+  <path d="M 358 124 A 40 40 0 0 1 358 152" fill="none" stroke="#56aee8" stroke-width="3" />
+  <path d="M 384 114 A 68 68 0 0 1 384 162" fill="none" stroke="#56aee8" stroke-width="3" stroke-dasharray="5 5" />
 
   <!-- Obstacle block -->
-  <rect x="434" y="110" width="46" height="46" rx="6" fill="#faeae3" stroke="#b04622" stroke-width="3" />
-  <text x="457" y="138" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#b04622">OBS</text>
+  <rect x="434" y="114" width="48" height="48" rx="12" fill="#ffd6eb" stroke="#c84b90" stroke-width="3" />
+  <text x="458" y="143" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#7c2259">STOP</text>
 
   <!-- Robot chassis -->
-  <g transform="translate(242, 92)">
-    <!-- Wheels -->
-    <rect x="14" y="-10" width="42" height="14" rx="4" fill="#182026" />
-    <rect x="14" y="76" width="42" height="14" rx="4" fill="#182026" />
-    <!-- Body -->
-    <rect x="0" y="4" width="84" height="72" rx="12" fill="#0e5a5a" stroke="#182026" stroke-width="2.5" />
-    <!-- Controller screen -->
-    <rect x="16" y="18" width="40" height="44" rx="6" fill="#f7f4ee" />
-    <text x="36" y="44" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#182026">BOT</text>
-    <!-- Front sensor bar -->
-    <rect x="76" y="16" width="12" height="48" rx="4" fill="#b04622" />
+  <g transform="translate(242, 98)">
+    <rect x="14" y="-10" width="42" height="14" rx="7" fill="#5e3a87" />
+    <rect x="14" y="76" width="42" height="14" rx="7" fill="#5e3a87" />
+    <rect x="0" y="4" width="84" height="72" rx="18" fill="#c3a6ff" stroke="#5b3f75" stroke-width="3" />
+    <rect x="16" y="18" width="40" height="44" rx="10" fill="#ffffff" />
+    <circle cx="29" cy="36" r="3.5" fill="#3b2654" />
+    <circle cx="43" cy="36" r="3.5" fill="#3b2654" />
+    <path d="M30 46 Q36 52 42 46" fill="none" stroke="#5b3f75" stroke-width="2.5" stroke-linecap="round" />
+    <rect x="76" y="18" width="12" height="44" rx="6" fill="#ff8ec7" stroke="#5b3f75" stroke-width="2" />
   </g>
 
-  <!-- Telemetry pill -->
-  <rect x="80" y="72" width="152" height="58" rx="8" fill="#f7f4ee" stroke="#d5cec2" stroke-width="1.5" />
-  <text x="94" y="96" font-family="monospace" font-size="11" font-weight="700" fill="#0e5a5a">LIGHT: CALIBRATED</text>
-  <text x="94" y="116" font-family="monospace" font-size="11" font-weight="700" fill="#b04622">DIST: 14 cm (STOP)</text>
-
-  <text x="320" y="374" text-anchor="middle" font-family="monospace" font-size="13" fill="#45515c">PROJECT 03 · AUTONOMOUS LINE-FOLLOWING &amp; OBSTACLE BOT</text>
+  <!-- Little stars -->
+  <path d="M116 96 L119 103 L126 106 L119 109 L116 116 L113 109 L106 106 L113 103 Z" fill="#ffd95a" />
+  <path d="M532 92 L535 99 L542 102 L535 105 L532 112 L529 105 L522 102 L529 99 Z" fill="#ff9ecf" />
 </svg>

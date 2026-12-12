@@ -65,7 +65,7 @@
     });
 
     if (statusEl && isLiveUrl) {
-      statusEl.textContent = "Source code is linked directly to Fatima's public GitHub repository.";
+      statusEl.textContent = "Source code is linked directly to Fatima Karimova's public GitHub repository.";
     }
   }
 

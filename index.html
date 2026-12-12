@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fatima — SITE 1101 Personal Portfolio</title>
-  <meta name="description" content="Personal portfolio of Fatima for SITE 1101: Principles of Information Systems, featuring hardware, Hour of Code, robotics projects, and an interactive circuit resume.">
+  <title>Fatima Karimova — SITE 1101 Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Fatima Karimova for SITE 1101: Principles of Information Systems, featuring projects, mini games, and an interactive circuit resume.">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
@@ -17,8 +17,8 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="index.html">
-        <span class="brand__mark" aria-hidden="true">F.</span>
-        <span data-student-name>Fatima</span>
+        <span class="brand__mark" aria-hidden="true">★</span>
+        <span data-student-name>Fatima Karimova</span>
       </a>
 
       <button
@@ -35,6 +35,7 @@
           <li><a class="site-nav__link" href="about.html">About</a></li>
           <li><a class="site-nav__link" href="projects.html">Projects</a></li>
           <li><a class="site-nav__link" href="resume.html">Interactive Resume</a></li>
+          <li><a class="site-nav__link" href="games.html">Games</a></li>
         </ul>
         <a
           class="site-nav__repo"
@@ -52,20 +53,32 @@
   </header>
 
   <main id="main-content">
-    <section class="section" aria-labelledby="hero-heading">
+    <section class="section hero-section" aria-labelledby="hero-heading">
       <div class="container hero-grid">
         <div>
+          <div class="sky-decor" aria-hidden="true">
+            <span class="sky-decor__star">✦</span>
+            <span>☁</span>
+            <span class="sky-decor__star">★</span>
+            <span>☁</span>
+            <span class="sky-decor__star">✦</span>
+          </div>
           <span class="eyebrow" data-home-eyebrow>SITE 1101 Portfolio</span>
-          <h1 id="hero-heading" data-home-headline>
-            Hi, I'm Fatima. I learn by wiring circuits, writing clean code, and testing how systems behave.
-          </h1>
-          <p class="lead" data-home-summary>
-            I am an undergraduate student working through hardware fundamentals, introductory robotics, community coding workshops, and static web development. This site documents my coursework projects and doubles as an interactive resume.
-          </p>
+          <h1 id="hero-heading" data-home-headline>Hey, I'm Fatima! ♡</h1>
+
+          <div class="hero-intro" data-home-intro>
+            <p class="hero-intro__line">Welcome to my little colorful corner of the internet!</p>
+            <p class="hero-intro__line">I'm so happy you're here. This is a place where creativity meets curiosity, random ideas turn into fun little adventures, and there's always something unexpected waiting around the corner.</p>
+            <p class="hero-intro__line">Feel free to explore, click around, discover new things, and most importantly, have fun!</p>
+            <p class="hero-intro__line">No rules, no boring stuff — just a little world full of colors, surprises, and pieces of me.</p>
+            <p class="hero-intro__line">So, shall we explore? ✨</p>
+          </div>
+
           <div class="button-row">
             <a class="btn btn--primary" href="projects.html">Explore My Projects</a>
+            <a class="btn btn--sunny" href="games.html">Play Mini Games</a>
             <a class="btn btn--warm" href="resume.html">Play Interactive Resume</a>
-            <a class="btn btn--secondary" href="about.html">Read My Background</a>
+            <a class="btn btn--secondary" href="about.html">About Me</a>
           </div>
         </div>
 
@@ -73,14 +86,14 @@
           <div class="portrait-frame__media">
             <img
               src="assets/images/profile-fatima.svg"
-              alt="Illustrated placeholder portrait for Fatima featuring her initials and notebook grid backdrop — replace with a personal photo"
+              alt="Illustrated rainbow pony placeholder portrait for Fatima Karimova with pastel clouds and stars"
               width="480"
               height="540"
               data-profile-photo
             >
           </div>
           <figcaption class="portrait-frame__caption" data-profile-caption>
-            Placeholder portrait — Fatima can replace <code>assets/images/profile-fatima.svg</code> with her own photo.
+            Placeholder portrait — Fatima Karimova can replace <code>assets/images/profile-fatima.svg</code> with her own photo.
           </figcaption>
         </figure>
       </div>
@@ -100,7 +113,7 @@
             <h3 class="stat-card__label">Current Focus</h3>
             <p class="stat-card__value">Writing readable HTML, modular CSS, vanilla JavaScript, and clean Git commit histories.</p>
           </article>
-          <article class="card card--accent-top">
+          <article class="card card--rainbow-top">
             <h3 class="stat-card__label">Coursework Track</h3>
             <p class="stat-card__value">Connecting digital logic circuits, Hour of Code teaching, and autonomous robotics labs.</p>
           </article>
@@ -118,60 +131,56 @@
           <div class="section-header__copy">
             <span class="eyebrow">Selected Work</span>
             <h2 id="featured-heading">Core SITE 1101 projects</h2>
-            <p class="muted">Each project taught a different layer of information systems — from physical gates on a breadboard to teaching beginners and calibrating sensors.</p>
           </div>
           <a class="btn btn--secondary" href="projects.html">View all 4 projects</a>
         </div>
 
         <div class="grid-3">
-          <article class="preview-card">
+          <article class="preview-card" data-project-sync="project-1">
             <div class="preview-card__media">
               <img
                 src="assets/images/project-logic-gates.svg"
-                alt="Diagram of a breadboard logic gate circuit with switches, resistors, IC chip, and output LEDs"
+                alt="Pastel illustration of a breadboard logic gate circuit with switches, a logic chip, and a glowing LED"
                 width="640"
                 height="400"
+                data-project-image
               >
             </div>
             <div class="preview-card__body">
-              <span class="preview-card__meta">Project 01 · Hardware &amp; Logic</span>
-              <h3>Logic Gate Breadboard Lab</h3>
-              <p>Wired AND, OR, NOT, and XOR gates on a solderless breadboard and verified every truth-table state with switches and LEDs.</p>
-              <a class="preview-card__link" href="projects.html#project-1">Inspect Project 01</a>
+              <h3><a class="preview-card__title-link" href="projects.html#project-1" data-project-title>Logic Gate Breadboard Lab</a></h3>
+              <p data-project-summary>Built working AND, OR, NOT, and XOR circuits on a breadboard using switches and glowing LEDs. It was a fun, hands-on way to watch computer logic come to life!</p>
             </div>
           </article>
 
-          <article class="preview-card">
+          <article class="preview-card" data-project-sync="project-2">
             <div class="preview-card__media">
               <img
                 src="assets/images/project-hour-of-code.svg"
-                alt="Illustration of students collaborating around laptops with visual code blocks during an Hour of Code workshop"
+                alt="Pastel illustration of colorful visual code blocks beside a cheerful grid puzzle from an Hour of Code workshop"
                 width="640"
                 height="400"
+                data-project-image
               >
             </div>
             <div class="preview-card__body">
-              <span class="preview-card__meta">Project 02 · Hour of Code</span>
-              <h3>Hour of Code School Workshop</h3>
-              <p>Facilitated a 60-minute beginner coding session using unplugged grid warm-ups and pair debugging exercises.</p>
-              <a class="preview-card__link" href="projects.html#project-2">Inspect Project 02</a>
+              <h3><a class="preview-card__title-link" href="projects.html#project-2" data-project-title>Hour of Code School Workshop</a></h3>
+              <p data-project-summary>Helped lead a friendly coding workshop for local school students with visual puzzles and pair challenges. Everyone got to experiment with loops and celebrate solving their own mazes.</p>
             </div>
           </article>
 
-          <article class="preview-card">
+          <article class="preview-card" data-project-sync="project-3">
             <div class="preview-card__media">
               <img
                 src="assets/images/project-robotics.svg"
-                alt="Top-down technical schematic of a two-wheeled robot following a curved path while scanning an obstacle ahead"
+                alt="Pastel illustration of a wheeled robot following a curved line while scanning an obstacle ahead"
                 width="640"
                 height="400"
+                data-project-image
               >
             </div>
             <div class="preview-card__body">
-              <span class="preview-card__meta">Project 03 · Robotics</span>
-              <h3>Autonomous Line &amp; Obstacle Bot</h3>
-              <p>Calibrated reflected-light and distance sensors so a wheeled robot could track curves and stop safely before obstacles.</p>
-              <a class="preview-card__link" href="projects.html#project-3">Inspect Project 03</a>
+              <h3><a class="preview-card__title-link" href="projects.html#project-3" data-project-title>Autonomous Line &amp; Obstacle Bot</a></h3>
+              <p data-project-summary>Built and programmed a compact wheeled robot that follows a floor track and pauses safely when it spots an obstacle. Tuning its sensors made watching it glide around the curves extra fun!</p>
             </div>
           </article>
         </div>
@@ -181,15 +190,23 @@
     <section class="section section--tinted" aria-labelledby="resume-cta-heading">
       <div class="container">
         <div class="callout">
+          <img
+            class="callout__mascot"
+            src="assets/images/pony-cloud.svg"
+            alt="Original pastel pink rainbow pony resting on a fluffy cloud"
+            width="240"
+            height="240"
+          >
           <div class="callout__body">
-            <span class="eyebrow">Interactive Bonus Page</span>
-            <h2 id="resume-cta-heading">Route the circuit to unlock my resume</h2>
+            <span class="eyebrow">Play &amp; Explore</span>
+            <h2 id="resume-cta-heading">Try the Interactive Resume &amp; Rainbow Pony Games</h2>
             <p class="muted">
-              Instead of a static bullet list, my resume page is a playable 6&times;5 Circuit Switchboard. Rotate wire tiles using your mouse or keyboard to power five resume stations — or switch to the full linear view at any time.
+              Route glowing circuits on the 6&times;5 Switchboard to unlock my resume, or head over to the Games page for Pony Memory Match and Star Catcher!
             </p>
           </div>
           <div class="button-row callout__actions">
             <a class="btn btn--warm" href="resume.html">Open Circuit Switchboard</a>
+            <a class="btn btn--sunny" href="games.html">Go to Games</a>
           </div>
         </div>
       </div>
@@ -201,8 +218,8 @@
       <div class="site-footer__grid">
         <div>
           <p class="brand site-footer__brand">
-            <span class="brand__mark" aria-hidden="true">F.</span>
-            <span data-student-name>Fatima</span>
+            <span class="brand__mark" aria-hidden="true">★</span>
+            <span data-student-name>Fatima Karimova</span>
           </p>
           <p class="muted" data-site-tagline>
             Undergraduate student studying Information Systems and building clear, dependable systems from logic gates up to the web.
@@ -216,6 +233,7 @@
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="resume.html">Interactive Resume</a></li>
+            <li><a href="games.html">Games</a></li>
           </ul>
         </div>
 
@@ -236,7 +254,7 @@
       </div>
 
       <div class="site-footer__bottom">
-        <span data-site-course>SITE 1101: Principles of Information Systems</span>
+        <span><strong data-student-name>Fatima Karimova</strong> · <span data-site-course>SITE 1101: Principles of Information Systems</span></span>
         <span>Built with semantic HTML, modular CSS, and vanilla JavaScript.</span>
       </div>
     </div>

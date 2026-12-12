@@ -1,56 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="p2-title p2-desc">
-  <title id="p2-title">Project 2: Hour of Code Workshop Illustration</title>
-  <desc id="p2-desc">Visual diagram of block-based coding puzzle instructions alongside a grid maze route used in a beginner Hour of Code school workshop.</desc>
-
-  <rect width="640" height="400" fill="#efeae0" />
+  <title id="p2-title">Hour of Code School Workshop</title>
+  <desc id="p2-desc">Pastel illustration of colorful visual code blocks beside a cheerful grid puzzle from an Hour of Code workshop.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e3f4ff" />
+      <stop offset="50%" stop-color="#fff8d6" />
+      <stop offset="100%" stop-color="#ffeaf4" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg2)" />
 
   <!-- Left panel: visual code blocks -->
-  <rect x="44" y="46" width="256" height="294" rx="14" fill="#ffffff" stroke="#c8c0b2" stroke-width="2" />
-  <text x="64" y="78" font-family="monospace" font-size="12" font-weight="700" fill="#45515c">WORKSHOP BLOCKS</text>
+  <rect x="44" y="48" width="256" height="304" rx="22" fill="#ffffff" stroke="#d5c0ef" stroke-width="3" />
+  <text x="66" y="82" font-family="monospace" font-size="12" font-weight="700" fill="#6b508a">CODE BLOCKS</text>
 
-  <rect x="64" y="96" width="212" height="42" rx="8" fill="#0e5a5a" />
-  <text x="80" y="122" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff">repeat (3 times)</text>
+  <rect x="64" y="100" width="212" height="44" rx="14" fill="#b99dff" />
+  <text x="82" y="127" font-family="monospace" font-size="14" font-weight="700" fill="#2d1e42">repeat (3 times)</text>
 
-  <rect x="84" y="148" width="192" height="38" rx="8" fill="#e0f0ee" stroke="#0e5a5a" stroke-width="2" />
-  <text x="100" y="172" font-family="monospace" font-size="13" font-weight="700" fill="#0a4444">move forward</text>
+  <rect x="84" y="154" width="192" height="40" rx="14" fill="#ccecff" stroke="#7cc8ff" stroke-width="2" />
+  <text x="102" y="179" font-family="monospace" font-size="13" font-weight="700" fill="#2d1e42">move forward</text>
 
-  <rect x="84" y="196" width="192" height="38" rx="8" fill="#faeae3" stroke="#b04622" stroke-width="2" />
-  <text x="100" y="220" font-family="monospace" font-size="13" font-weight="700" fill="#8f3618">if path right → turn</text>
+  <rect x="84" y="204" width="192" height="40" rx="14" fill="#ffd6eb" stroke="#ff9ecf" stroke-width="2" />
+  <text x="102" y="229" font-family="monospace" font-size="13" font-weight="700" fill="#2d1e42">if right -> turn</text>
 
-  <rect x="64" y="248" width="212" height="42" rx="8" fill="#182026" />
-  <text x="80" y="274" font-family="monospace" font-size="13" font-weight="700" fill="#f7f4ee">check goal reached</text>
+  <rect x="64" y="256" width="212" height="44" rx="14" fill="#ffe57f" />
+  <text x="82" y="283" font-family="monospace" font-size="13" font-weight="700" fill="#2d1e42">reach the star!</text>
 
   <!-- Right panel: maze grid -->
-  <rect x="328" y="46" width="268" height="294" rx="14" fill="#ffffff" stroke="#c8c0b2" stroke-width="2" />
-  <text x="348" y="78" font-family="monospace" font-size="12" font-weight="700" fill="#45515c">PAIR MAZE CHALLENGE</text>
+  <rect x="328" y="48" width="268" height="304" rx="22" fill="#ffffff" stroke="#d5c0ef" stroke-width="3" />
+  <text x="350" y="82" font-family="monospace" font-size="12" font-weight="700" fill="#6b508a">PUZZLE MAZE</text>
 
-  <!-- 4x4 grid -->
-  <g stroke="#d5cec2" stroke-width="2" fill="#f7f4ee">
-    <rect x="354" y="96" width="52" height="52" />
-    <rect x="406" y="96" width="52" height="52" />
-    <rect x="458" y="96" width="52" height="52" />
-    <rect x="510" y="96" width="52" height="52" />
+  <g stroke="#e0d2f5" stroke-width="2" fill="#fcf8ff">
+    <rect x="354" y="100" width="52" height="52" rx="6" />
+    <rect x="406" y="100" width="52" height="52" rx="6" />
+    <rect x="458" y="100" width="52" height="52" rx="6" />
+    <rect x="510" y="100" width="52" height="52" rx="6" />
 
-    <rect x="354" y="148" width="52" height="52" />
-    <rect x="406" y="148" width="52" height="52" fill="#e6dfd1" />
-    <rect x="458" y="148" width="52" height="52" fill="#e6dfd1" />
-    <rect x="510" y="148" width="52" height="52" />
+    <rect x="354" y="152" width="52" height="52" rx="6" />
+    <rect x="406" y="152" width="52" height="52" rx="6" fill="#f3ecff" />
+    <rect x="458" y="152" width="52" height="52" rx="6" fill="#f3ecff" />
+    <rect x="510" y="152" width="52" height="52" rx="6" />
 
-    <rect x="354" y="200" width="52" height="52" />
-    <rect x="406" y="200" width="52" height="52" />
-    <rect x="458" y="200" width="52" height="52" />
-    <rect x="510" y="200" width="52" height="52" />
+    <rect x="354" y="204" width="52" height="52" rx="6" />
+    <rect x="406" y="204" width="52" height="52" rx="6" />
+    <rect x="458" y="204" width="52" height="52" rx="6" />
+    <rect x="510" y="204" width="52" height="52" rx="6" />
 
-    <rect x="354" y="252" width="52" height="52" fill="#e6dfd1" />
-    <rect x="406" y="252" width="52" height="52" fill="#e6dfd1" />
-    <rect x="458" y="252" width="52" height="52" />
-    <rect x="510" y="252" width="52" height="52" fill="#e0f0ee" />
+    <rect x="354" y="256" width="52" height="52" rx="6" fill="#f3ecff" />
+    <rect x="406" y="256" width="52" height="52" rx="6" fill="#f3ecff" />
+    <rect x="458" y="256" width="52" height="52" rx="6" />
+    <rect x="510" y="256" width="52" height="52" rx="6" fill="#fff5cc" />
   </g>
 
-  <!-- Path arrow -->
-  <path d="M 380 122 H 536 V 278" fill="none" stroke="#b04622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="380" cy="122" r="10" fill="#0e5a5a" />
-  <polygon points="536,262 547,282 525,282" fill="#b04622" />
-
-  <text x="320" y="374" text-anchor="middle" font-family="monospace" font-size="13" fill="#45515c">PROJECT 02 · HOUR OF CODE COMMUNITY WORKSHOP</text>
+  <path d="M 380 126 H 536 V 280" fill="none" stroke="#ff85c0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="380" cy="126" r="11" fill="#7cc8ff" stroke="#5b3f75" stroke-width="2.5" />
+  <!-- Goal star -->
+  <path d="M536 268 L540 278 L550 282 L540 286 L536 296 L532 286 L522 282 L532 278 Z" fill="#ffd447" stroke="#5b3f75" stroke-width="2" stroke-linejoin="round" />
 </svg>

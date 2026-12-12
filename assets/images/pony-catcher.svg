@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 130" width="180" height="130" role="img" aria-label="Rainbow pony star catcher">
+  <defs>
+    <linearGradient id="catcherMane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8ec7" />
+      <stop offset="35%" stop-color="#ffe066" />
+      <stop offset="70%" stop-color="#87d8ff" />
+      <stop offset="100%" stop-color="#c3a6ff" />
+    </linearGradient>
+  </defs>
+
+  <!-- Star-catching basket on back -->
+  <path d="M46 42 H104 L96 72 H54 Z" fill="#ffe57f" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+  <line x1="50" y1="54" x2="100" y2="54" stroke="#e0a938" stroke-width="2.5" />
+  <line x1="65" y1="42" x2="68" y2="72" stroke="#e0a938" stroke-width="2" />
+  <line x1="85" y1="42" x2="82" y2="72" stroke="#e0a938" stroke-width="2" />
+
+  <!-- Rainbow tail -->
+  <path d="M46 74 C20 68, 16 96, 32 106 C42 112, 54 102, 54 88 Z" fill="url(#catcherMane)" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Back legs -->
+  <rect x="52" y="88" width="13" height="28" rx="6.5" fill="#f7bddb" stroke="#5b3f75" stroke-width="2.8" />
+  <rect x="96" y="88" width="13" height="28" rx="6.5" fill="#f7bddb" stroke="#5b3f75" stroke-width="2.8" />
+
+  <!-- Pony body -->
+  <ellipse cx="82" cy="80" rx="34" ry="20" fill="#ffd6eb" stroke="#5b3f75" stroke-width="3" />
+
+  <!-- Front legs -->
+  <rect x="62" y="90" width="13" height="28" rx="6.5" fill="#ffd6eb" stroke="#5b3f75" stroke-width="2.8" />
+  <rect x="104" y="90" width="13" height="28" rx="6.5" fill="#ffd6eb" stroke="#5b3f75" stroke-width="2.8" />
+
+  <!-- Neck & Mane -->
+  <path d="M100 68 C106 50, 114 44, 126 44 L126 68 Z" fill="#ffd6eb" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+  <path d="M98 44 C82 50, 82 72, 98 76 C108 78, 114 66, 112 50 Z" fill="url(#catcherMane)" stroke="#5b3f75" stroke-width="2.8" stroke-linejoin="round" />
+
+  <!-- Ear -->
+  <path d="M108 32 L114 14 L124 30 Z" fill="#ffd6eb" stroke="#5b3f75" stroke-width="2.8" stroke-linejoin="round" />
+
+  <!-- Head -->
+  <circle cx="122" cy="48" r="20" fill="#ffd6eb" stroke="#5b3f75" stroke-width="3" />
+  <ellipse cx="139" cy="53" rx="11" ry="9" fill="#ffd6eb" stroke="#5b3f75" stroke-width="3" />
+  <rect x="118" y="42" width="20" height="18" rx="6" fill="#ffd6eb" />
+
+  <!-- Forelock -->
+  <path d="M110 32 C120 20, 136 26, 136 38 C126 35, 118 38, 110 44 Z" fill="url(#catcherMane)" stroke="#5b3f75" stroke-width="2.8" stroke-linejoin="round" />
+
+  <!-- Eye, blush, smile -->
+  <circle cx="126" cy="46" r="4" fill="#3b2654" />
+  <circle cx="127.5" cy="44.5" r="1.5" fill="#ffffff" />
+  <ellipse cx="133" cy="54" rx="4.5" ry="2.6" fill="#ff96c5" opacity="0.7" />
+  <path d="M137 56 Q141 60 145 56" fill="none" stroke="#5b3f75" stroke-width="2.2" stroke-linecap="round" />
+</svg>

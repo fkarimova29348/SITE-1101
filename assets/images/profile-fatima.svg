@@ -1,33 +1,89 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 540" width="480" height="540" role="img" aria-labelledby="portrait-title portrait-desc">
-  <title id="portrait-title">Placeholder Portrait for Fatima</title>
-  <desc id="portrait-desc">An editorial studio portrait placeholder with notebook grid lines, a warm teal arch, and Fatima's initials until a real photo is added.</desc>
+  <title id="portrait-title">Rainbow Pony Portrait Frame for Fatima Karimova</title>
+  <desc id="portrait-desc">A cheerful pastel rainbow and cloud illustration featuring an original pastel pony and Fatima Karimova's name banner until a personal photo is added.</desc>
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d9d1c3" stroke-width="1" />
-    </pattern>
+    <linearGradient id="pSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dff4ff" />
+      <stop offset="55%" stop-color="#f5edff" />
+      <stop offset="100%" stop-color="#ffeaf4" />
+    </linearGradient>
+    <linearGradient id="pMane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8ec7" />
+      <stop offset="35%" stop-color="#ffe066" />
+      <stop offset="70%" stop-color="#87d8ff" />
+      <stop offset="100%" stop-color="#c3a6ff" />
+    </linearGradient>
   </defs>
 
-  <rect width="480" height="540" fill="#efeae0" />
-  <rect width="480" height="540" fill="url(#grid)" />
+  <rect width="480" height="540" fill="url(#pSky)" />
 
-  <!-- Editorial arch frame -->
-  <path d="M 88 470 L 88 210 C 88 124 156 64 240 64 C 324 64 392 124 392 210 L 392 470 Z" fill="#0e5a5a" />
-  <path d="M 106 470 L 106 212 C 106 136 166 82 240 82 C 314 82 374 136 374 212 L 374 470 Z" fill="#146c6c" />
+  <!-- Twinkling stars -->
+  <path d="M74 64 L78 75 L89 79 L78 83 L74 94 L70 83 L59 79 L70 75 Z" fill="#ffd95a" />
+  <path d="M402 74 L405.5 83 L414.5 86.5 L405.5 90 L402 99 L398.5 90 L389.5 86.5 L398.5 83 Z" fill="#ffffff" />
+  <path d="M388 158 L390.5 165 L397.5 167.5 L390.5 170 L388 177 L385.5 170 L378.5 167.5 L385.5 165 Z" fill="#ffd95a" />
+  <circle cx="116" cy="146" r="5" fill="#ffffff" />
+  <circle cx="348" cy="108" r="4.5" fill="#ff9ecf" />
 
-  <!-- Subtle circuit line accent -->
-  <path d="M 40 120 H 124 M 356 120 H 440" stroke="#b04622" stroke-width="3" stroke-linecap="round" />
-  <circle cx="124" cy="120" r="6" fill="#f7f4ee" stroke="#b04622" stroke-width="3" />
-  <circle cx="356" cy="120" r="6" fill="#f7f4ee" stroke="#b04622" stroke-width="3" />
+  <!-- Rainbow arch -->
+  <path d="M 66 368 A 174 174 0 0 1 414 368" fill="none" stroke="#ff99cc" stroke-width="16" stroke-linecap="round" />
+  <path d="M 84 368 A 156 156 0 0 1 396 368" fill="none" stroke="#ffc485" stroke-width="16" stroke-linecap="round" />
+  <path d="M 102 368 A 138 138 0 0 1 378 368" fill="none" stroke="#ffe77a" stroke-width="16" stroke-linecap="round" />
+  <path d="M 120 368 A 120 120 0 0 1 360 368" fill="none" stroke="#92e6c6" stroke-width="16" stroke-linecap="round" />
+  <path d="M 138 368 A 102 102 0 0 1 342 368" fill="none" stroke="#8fd6ff" stroke-width="16" stroke-linecap="round" />
+  <path d="M 156 368 A 84 84 0 0 1 324 368" fill="none" stroke="#cbb0ff" stroke-width="16" stroke-linecap="round" />
 
-  <!-- Stylized portrait silhouette -->
-  <circle cx="240" cy="212" r="56" fill="#f7f4ee" />
-  <path d="M 148 398 C 154 328 190 294 240 294 C 290 294 326 328 332 398 Z" fill="#f7f4ee" />
-  <path d="M 206 312 L 240 344 L 274 312" fill="none" stroke="#b04622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Fluffy clouds -->
+  <g fill="#ffffff" stroke="#dfd3f5" stroke-width="2.5">
+    <circle cx="94" cy="368" r="36" />
+    <circle cx="144" cy="360" r="44" />
+    <circle cx="206" cy="366" r="42" />
+    <circle cx="272" cy="366" r="42" />
+    <circle cx="334" cy="360" r="44" />
+    <circle cx="386" cy="368" r="36" />
+    <rect x="94" y="362" width="292" height="44" stroke="none" />
+  </g>
+  <ellipse cx="240" cy="378" rx="164" ry="26" fill="#ffffff" />
 
-  <!-- Monogram badge -->
-  <rect x="108" y="422" width="264" height="44" rx="22" fill="#f7f4ee" stroke="#d5cec2" stroke-width="2" />
-  <text x="240" y="450" text-anchor="middle" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#182026">FATIMA · SITE 1101</text>
+  <!-- Original cute rainbow pony centered on cloud -->
+  <g transform="translate(106, 134) scale(1.12)">
+    <!-- Tail -->
+    <path d="M74 134 C44 128, 36 154, 52 170 C62 179, 80 172, 82 154 Z" fill="url(#pMane)" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+    <!-- Back legs -->
+    <rect x="82" y="148" width="16" height="36" rx="8" fill="#f7bddb" stroke="#5b3f75" stroke-width="3" />
+    <rect x="134" y="148" width="16" height="36" rx="8" fill="#f7bddb" stroke="#5b3f75" stroke-width="3" />
+    <!-- Body -->
+    <ellipse cx="118" cy="138" rx="42" ry="26" fill="#ffd6eb" stroke="#5b3f75" stroke-width="3" />
+    <!-- Star sparkle on body -->
+    <path d="M114 128 L117 135 L124 137 L117 140 L114 147 L111 140 L104 137 L111 135 Z" fill="#ffe57f" />
+    <!-- Front legs -->
+    <rect x="94" y="150" width="16" height="36" rx="8" fill="#ffd6eb" stroke="#5b3f75" stroke-width="3" />
+    <rect x="144" y="150" width="16" height="36" rx="8" fill="#ffd6eb" stroke="#5b3f75" stroke-width="3" />
+    <rect x="94" y="176" width="16" height="10" rx="5" fill="#c9a8ff" stroke="#5b3f75" stroke-width="2.5" />
+    <rect x="144" y="176" width="16" height="10" rx="5" fill="#c9a8ff" stroke="#5b3f75" stroke-width="2.5" />
+    <!-- Neck & Mane -->
+    <path d="M138 124 C144 102, 152 94, 166 94 L168 124 Z" fill="#ffd6eb" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+    <path d="M134 92 C114 96, 110 124, 130 132 C142 136, 152 120, 150 100 Z" fill="url(#pMane)" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+    <!-- Ear -->
+    <path d="M144 76 L152 54 L164 74 Z" fill="#ffd6eb" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+    <path d="M149 72 L153 60 L159 71 Z" fill="#ff9ec8" />
+    <!-- Head & snout -->
+    <circle cx="162" cy="96" r="24" fill="#ffd6eb" stroke="#5b3f75" stroke-width="3" />
+    <ellipse cx="182" cy="102" rx="14" ry="11" fill="#ffd6eb" stroke="#5b3f75" stroke-width="3" />
+    <rect x="158" y="88" width="24" height="22" rx="8" fill="#ffd6eb" />
+    <!-- Forelock -->
+    <path d="M146 76 C158 62, 178 68, 178 84 C166 80, 156 84, 146 92 Z" fill="url(#pMane)" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+    <!-- Face -->
+    <circle cx="166" cy="93" r="5" fill="#3b2654" />
+    <circle cx="168" cy="91" r="2" fill="#ffffff" />
+    <ellipse cx="174" cy="103" rx="5.5" ry="3.2" fill="#ff96c5" opacity="0.7" />
+    <path d="M180 106 Q185 110 190 106" fill="none" stroke="#5b3f75" stroke-width="2.5" stroke-linecap="round" />
+    <circle cx="188" cy="98" r="1.5" fill="#5b3f75" />
+  </g>
 
-  <!-- Corner label -->
-  <text x="240" y="512" text-anchor="middle" font-family="monospace" font-size="13" fill="#45515c">REPLACE WITH PERSONAL PHOTO</text>
+  <!-- Name ribbon badge -->
+  <rect x="74" y="424" width="332" height="48" rx="24" fill="#ffffff" stroke="#d4b8f0" stroke-width="2.5" />
+  <text x="240" y="454" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#3b2654">Fatima Karimova · SITE 1101</text>
+
+  <!-- Bottom note -->
+  <text x="240" y="506" text-anchor="middle" font-family="monospace" font-size="12.5" fill="#5c4878">ILLUSTRATED PLACEHOLDER PORTRAIT</text>
 </svg>

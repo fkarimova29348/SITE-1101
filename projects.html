@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects — Fatima | SITE 1101 Portfolio</title>
-  <meta name="description" content="SITE 1101 coursework and personal projects by Fatima: Logic Gate Breadboard Lab, Hour of Code Workshop, Autonomous Robotics, and Modular Portfolio.">
+  <title>Projects — Fatima Karimova | SITE 1101 Portfolio</title>
+  <meta name="description" content="SITE 1101 projects by Fatima Karimova: Logic Gate Breadboard Lab, Hour of Code Workshop, Autonomous Robotics, and Modular Portfolio.">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
@@ -17,8 +17,8 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="index.html">
-        <span class="brand__mark" aria-hidden="true">F.</span>
-        <span data-student-name>Fatima</span>
+        <span class="brand__mark" aria-hidden="true">★</span>
+        <span data-student-name>Fatima Karimova</span>
       </a>
 
       <button
@@ -35,6 +35,7 @@
           <li><a class="site-nav__link" href="about.html">About</a></li>
           <li><a class="site-nav__link" href="projects.html" aria-current="page">Projects</a></li>
           <li><a class="site-nav__link" href="resume.html">Interactive Resume</a></li>
+          <li><a class="site-nav__link" href="games.html">Games</a></li>
         </ul>
         <a
           class="site-nav__repo"
@@ -53,12 +54,21 @@
 
   <main id="main-content">
     <section class="page-intro" aria-labelledby="projects-heading">
-      <div class="container page-intro__inner">
-        <span class="eyebrow">Coursework &amp; Builds</span>
-        <h1 id="projects-heading">Projects</h1>
-        <p class="lead">
-          Four hands-on projects from SITE 1101 — covering physical logic gates, community teaching during Hour of Code, autonomous robotics, and this modular website. Each entry documents what broke, how it was tested, and the core artifact behind it.
-        </p>
+      <div class="container page-intro__layout">
+        <div class="page-intro__inner">
+          <span class="eyebrow">Coursework &amp; Builds</span>
+          <h1 id="projects-heading">Projects</h1>
+          <p class="lead">
+            A quick, cheerful look at the four SITE 1101 projects I worked on — from glowing logic circuits to robotics and this website.
+          </p>
+        </div>
+        <img
+          class="page-intro__mascot"
+          src="assets/images/pony-sky.svg"
+          alt="Original pastel sky-blue pony leaping over a rainbow"
+          width="240"
+          height="240"
+        >
       </div>
     </section>
 
@@ -75,323 +85,79 @@
         </div>
 
         <p class="muted" role="status" aria-live="polite" data-filter-status>
-          Showing 4 of 4 projects (all categories). Project titles, descriptions, and image paths can also be updated in <code>data/profile.json</code>.
+          Showing 4 of 4 projects (all categories).
         </p>
 
-        <div class="project-list">
-          <!-- PROJECT 1: Hardware & Logic Gates (includes Truth Table breakdown) -->
-          <article class="project-showcase" id="project-1" data-project-card data-category="hardware">
-            <div class="project-showcase__grid">
-              <div class="project-showcase__media">
-                <figure class="project-showcase__figure">
-                  <div class="project-showcase__image-wrap">
-                    <img
-                      src="assets/images/project-logic-gates.svg"
-                      alt="Diagram of a breadboard logic gate circuit with switches, resistors, IC chip, and output LEDs"
-                      width="640"
-                      height="400"
-                      data-project-image
-                    >
-                  </div>
-                  <figcaption class="project-showcase__caption">
-                    Custom wiring schematic — replace with Fatima's real Project 1 breadboard photo when ready.
-                  </figcaption>
-                </figure>
-              </div>
-
-              <div class="project-showcase__content">
-                <div>
-                  <span class="eyebrow">Project 01 · Hardware &amp; Logic</span>
-                  <h3 data-project-title>Logic Gate Breadboard Lab</h3>
-                  <div class="project-meta-row">
-                    <span>SITE 1101 · Lab Project 1</span>
-                    <span>Role: Circuit Builder &amp; Documenter</span>
-                  </div>
-                </div>
-
-                <p data-project-summary>
-                  Constructed working AND, OR, NOT, and XOR circuits on a solderless breadboard to verify Boolean truth tables directly with physical switches and LEDs.
-                </p>
-
-                <div class="project-notes">
-                  <div>
-                    <h4>Debugging Challenge</h4>
-                    <p data-project-challenge>
-                      Loose jumper wires and swapped power rails initially caused false LED readings. Checking continuity row by row and color-coding power, ground, and signal wires made troubleshooting predictable.
-                    </p>
-                  </div>
-                  <div>
-                    <h4>Measured Outcome</h4>
-                    <p data-project-outcome>
-                      Verified every input combination against expected outputs and documented clear wiring diagrams so teammates could rebuild the circuit in under ten minutes.
-                    </p>
-                  </div>
-                </div>
-
-                <details class="project-detail" open>
-                  <summary>Verified XOR Gate Truth Table</summary>
-                  <div class="project-detail__body data-table-wrap">
-                    <table class="data-table">
-                      <thead>
-                        <tr>
-                          <th scope="col">Input A</th>
-                          <th scope="col">Input B</th>
-                          <th scope="col">LED Output (A XOR B)</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr><td>0</td><td>0</td><td>0 (LED off)</td></tr>
-                        <tr><td>0</td><td>1</td><td>1 (LED on)</td></tr>
-                        <tr><td>1</td><td>0</td><td>1 (LED on)</td></tr>
-                        <tr><td>1</td><td>1</td><td>0 (LED off)</td></tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </details>
-
-                <ul class="tag-list" aria-label="Tools used in Project 1">
-                  <li><span class="tag tag--accent">Breadboard</span></li>
-                  <li><span class="tag">Logic ICs</span></li>
-                  <li><span class="tag">Switches &amp; LEDs</span></li>
-                  <li><span class="tag">Truth Tables</span></li>
-                </ul>
-              </div>
+        <div class="project-grid">
+          <article class="preview-card" id="project-1" data-project-card data-category="hardware">
+            <div class="preview-card__media">
+              <img
+                src="assets/images/project-logic-gates.svg"
+                alt="Pastel illustration of a breadboard logic gate circuit with switches, a logic chip, and a glowing LED"
+                width="640"
+                height="400"
+                data-project-image
+              >
+            </div>
+            <div class="preview-card__body">
+              <h3 data-project-title>Logic Gate Breadboard Lab</h3>
+              <p data-project-summary>
+                Built working AND, OR, NOT, and XOR circuits on a breadboard using switches and glowing LEDs. It was a fun, hands-on way to watch computer logic come to life!
+              </p>
             </div>
           </article>
 
-          <!-- PROJECT 2: Hour of Code (includes 60-minute session timeline) -->
-          <article class="project-showcase project-showcase--reversed" id="project-2" data-project-card data-category="outreach">
-            <div class="project-showcase__grid">
-              <div class="project-showcase__media">
-                <figure class="project-showcase__figure">
-                  <div class="project-showcase__image-wrap">
-                    <img
-                      src="assets/images/project-hour-of-code.svg"
-                      alt="Illustration of students collaborating around laptops with visual code blocks during an Hour of Code workshop"
-                      width="640"
-                      height="400"
-                      data-project-image
-                    >
-                  </div>
-                  <figcaption class="project-showcase__caption">
-                    Workshop flow graphic — replace with Fatima's Hour of Code classroom photos (with permission).
-                  </figcaption>
-                </figure>
-              </div>
-
-              <div class="project-showcase__content">
-                <div>
-                  <span class="eyebrow">Project 02 · Hour of Code</span>
-                  <h3 data-project-title>Hour of Code School Workshop</h3>
-                  <div class="project-meta-row">
-                    <span>SITE 1101 · Lab Project 2</span>
-                    <span>Role: Workshop Facilitator &amp; Coordinator</span>
-                  </div>
-                </div>
-
-                <p data-project-summary>
-                  Planned and delivered an introductory coding workshop for local students, turning loops and conditionals into hands-on puzzles anyone could finish in one class period.
-                </p>
-
-                <div class="project-notes">
-                  <div>
-                    <h4>Facilitation Challenge</h4>
-                    <p data-project-challenge>
-                      Students arrived with very different comfort levels using computers. Instead of lecturing from the front, our team broke the room into pairs and introduced each concept through a two-minute live demo.
-                    </p>
-                  </div>
-                  <div>
-                    <h4>Classroom Outcome</h4>
-                    <p data-project-outcome>
-                      Participants completed multi-step maze challenges on their own, asked questions about how games store rules, and left with certificates and self-study links.
-                    </p>
-                  </div>
-                </div>
-
-                <details class="project-detail" open>
-                  <summary>60-Minute Workshop Structure</summary>
-                  <div class="project-detail__body">
-                    <ol class="step-list">
-                      <li>
-                        <span class="step-list__time">0–10 min</span>
-                        <span>Unplugged warm-up: giving step-by-step directions to navigate a taped floor grid.</span>
-                      </li>
-                      <li>
-                        <span class="step-list__time">10–40 min</span>
-                        <span>Guided pair exercises covering sequences, repeat loops, and simple if-else checks.</span>
-                      </li>
-                      <li>
-                        <span class="step-list__time">40–55 min</span>
-                        <span>Open sandbox puzzle where pairs customize their own route and test edge cases.</span>
-                      </li>
-                      <li>
-                        <span class="step-list__time">55–60 min</span>
-                        <span>Group reflection, Q&amp;A on how software rules work, and completion certificates.</span>
-                      </li>
-                    </ol>
-                  </div>
-                </details>
-
-                <ul class="tag-list" aria-label="Skills used in Project 2">
-                  <li><span class="tag tag--accent">Workshop Planning</span></li>
-                  <li><span class="tag">Block Logic</span></li>
-                  <li><span class="tag">Pair Mentoring</span></li>
-                  <li><span class="tag">Presentation</span></li>
-                </ul>
-              </div>
+          <article class="preview-card" id="project-2" data-project-card data-category="outreach">
+            <div class="preview-card__media">
+              <img
+                src="assets/images/project-hour-of-code.svg"
+                alt="Pastel illustration of colorful visual code blocks beside a cheerful grid puzzle from an Hour of Code workshop"
+                width="640"
+                height="400"
+                data-project-image
+              >
+            </div>
+            <div class="preview-card__body">
+              <h3 data-project-title>Hour of Code School Workshop</h3>
+              <p data-project-summary>
+                Helped lead a friendly coding workshop for local school students with visual puzzles and pair challenges. Everyone got to experiment with loops and celebrate solving their own mazes.
+              </p>
             </div>
           </article>
 
-          <!-- PROJECT 3: Robotics (includes Sensor State Machine table) -->
-          <article class="project-showcase" id="project-3" data-project-card data-category="robotics">
-            <div class="project-showcase__grid">
-              <div class="project-showcase__media">
-                <figure class="project-showcase__figure">
-                  <div class="project-showcase__image-wrap">
-                    <img
-                      src="assets/images/project-robotics.svg"
-                      alt="Top-down technical schematic of a two-wheeled robot following a curved path while scanning an obstacle ahead"
-                      width="640"
-                      height="400"
-                      data-project-image
-                    >
-                  </div>
-                  <figcaption class="project-showcase__caption">
-                    Robot sensor schematic — replace with Fatima's Project 3 robotics build photo or track test screenshot.
-                  </figcaption>
-                </figure>
-              </div>
-
-              <div class="project-showcase__content">
-                <div>
-                  <span class="eyebrow">Project 03 · Robotics</span>
-                  <h3 data-project-title>Autonomous Line &amp; Obstacle Bot</h3>
-                  <div class="project-meta-row">
-                    <span>SITE 1101 · Lab Project 3</span>
-                    <span>Role: Sensor Calibration &amp; Control Logic</span>
-                  </div>
-                </div>
-
-                <p data-project-summary>
-                  Built and programmed a compact wheeled robot capable of tracking a dark floor line while pausing or steering around obstacles placed in its path.
-                </p>
-
-                <div class="project-notes">
-                  <div>
-                    <h4>Calibration Challenge</h4>
-                    <p data-project-challenge>
-                      Classroom lighting changed the reflected-light readings between test runs, causing the robot to drift on sharp corners. Adding a quick calibration step before each run and slowing turn speed stabilized tracking.
-                    </p>
-                  </div>
-                  <div>
-                    <h4>Track Outcome</h4>
-                    <p data-project-outcome>
-                      Completed full laps on the practice track without manual intervention and recorded repeatable behavior across three lighting conditions.
-                    </p>
-                  </div>
-                </div>
-
-                <details class="project-detail" open>
-                  <summary>Control Loop Decision Rules</summary>
-                  <div class="project-detail__body data-table-wrap">
-                    <table class="data-table">
-                      <thead>
-                        <tr>
-                          <th scope="col">Sensor Condition</th>
-                          <th scope="col">Robot Action</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr><td>Obstacle &lt; 15 cm</td><td>Stop both motors, scan clear side, wait or detour</td></tr>
-                        <tr><td>Left dark / Right light</td><td>Pivot gently left to re-center over track</td></tr>
-                        <tr><td>Left light / Right dark</td><td>Pivot gently right to re-center over track</td></tr>
-                        <tr><td>Both aligned on line</td><td>Drive forward at steady calibration speed</td></tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </details>
-
-                <ul class="tag-list" aria-label="Tools used in Project 3">
-                  <li><span class="tag tag--accent">Robotics Kit</span></li>
-                  <li><span class="tag">Light &amp; Distance Sensors</span></li>
-                  <li><span class="tag">State Machine</span></li>
-                  <li><span class="tag">Calibration</span></li>
-                </ul>
-              </div>
+          <article class="preview-card" id="project-3" data-project-card data-category="robotics">
+            <div class="preview-card__media">
+              <img
+                src="assets/images/project-robotics.svg"
+                alt="Pastel illustration of a wheeled robot following a curved line while scanning an obstacle ahead"
+                width="640"
+                height="400"
+                data-project-image
+              >
+            </div>
+            <div class="preview-card__body">
+              <h3 data-project-title>Autonomous Line &amp; Obstacle Bot</h3>
+              <p data-project-summary>
+                Built and programmed a compact wheeled robot that follows a floor track and pauses safely when it spots an obstacle. Tuning its sensors made watching it glide around the curves extra fun!
+              </p>
             </div>
           </article>
 
-          <!-- PROJECT 4: Modular Portfolio & Gamified Resume (includes Architecture Checklist) -->
-          <article class="project-showcase project-showcase--reversed" id="project-4" data-project-card data-category="web">
-            <div class="project-showcase__grid">
-              <div class="project-showcase__media">
-                <figure class="project-showcase__figure">
-                  <div class="project-showcase__image-wrap">
-                    <img
-                      src="assets/images/project-portfolio-systems.svg"
-                      alt="Diagram showing modular HTML pages, CSS stylesheets, JSON profile data, and the interactive circuit resume board"
-                      width="640"
-                      height="400"
-                      data-project-image
-                    >
-                  </div>
-                  <figcaption class="project-showcase__caption">
-                    Static site architecture showing how HTML, CSS, JS, and <code>data/profile.json</code> stay cleanly separated.
-                  </figcaption>
-                </figure>
-              </div>
-
-              <div class="project-showcase__content">
-                <div>
-                  <span class="eyebrow">Project 04 · Web &amp; Systems</span>
-                  <h3 data-project-title>Modular Portfolio &amp; Circuit Resume</h3>
-                  <div class="project-meta-row">
-                    <span>SITE 1101 · Individual Website</span>
-                    <span>Role: Designer &amp; Front-End Developer</span>
-                  </div>
-                </div>
-
-                <p data-project-summary>
-                  Created this multi-page static portfolio with zero external libraries, separating profile content into JSON and turning my resume into a playable circuit-routing puzzle.
-                </p>
-
-                <div class="project-notes">
-                  <div>
-                    <h4>Engineering Challenge</h4>
-                    <p data-project-challenge>
-                      Making an interactive resume that stays genuinely fun to play while remaining keyboard-accessible, responsive on small screens, and completely readable even if JavaScript is disabled.
-                    </p>
-                  </div>
-                  <div>
-                    <h4>Shipped Outcome</h4>
-                    <p data-project-outcome>
-                      Built a 6&times;5 rotatable conduit grid using breadth-first signal tracing, backed by ARIA live announcements, reduced-motion support, and a full static resume fallback.
-                    </p>
-                  </div>
-                </div>
-
-                <details class="project-detail" open>
-                  <summary>Project Architecture Decisions</summary>
-                  <div class="project-detail__body">
-                    <ul>
-                      <li>Relative paths everywhere so the site works cleanly at both <code>/</code> and <code>/SITE-1101/</code>.</li>
-                      <li>Single editable <code>data/profile.json</code> file for personal copy, project summaries, and the repository URL.</li>
-                      <li>Zero remote fonts or CDNs so every asset loads offline and reliably.</li>
-                      <li>Progressive enhancement with a complete static <code>&lt;noscript&gt;</code> resume view.</li>
-                    </ul>
-                    <div class="button-row">
-                      <a class="btn btn--warm btn--sm" href="resume.html">Try the Interactive Circuit Resume</a>
-                    </div>
-                  </div>
-                </details>
-
-                <ul class="tag-list" aria-label="Technologies used in Project 4">
-                  <li><span class="tag tag--accent">HTML5</span></li>
-                  <li><span class="tag">Modular CSS</span></li>
-                  <li><span class="tag">Vanilla JavaScript</span></li>
-                  <li><span class="tag">GitHub Pages</span></li>
-                </ul>
-              </div>
+          <article class="preview-card" id="project-4" data-project-card data-category="web">
+            <div class="preview-card__media">
+              <img
+                src="assets/images/project-portfolio-systems.svg"
+                alt="Pastel illustration of colorful website pages, styles, scripts, and an interactive resume"
+                width="640"
+                height="400"
+                data-project-image
+              >
+            </div>
+            <div class="preview-card__body">
+              <h3 data-project-title>Modular Portfolio &amp; Circuit Resume</h3>
+              <p data-project-summary>
+                Created this colorful multi-page portfolio using plain HTML, CSS, and JavaScript. It brings together my SITE 1101 coursework, an interactive resume puzzle, and rainbow pony games.
+              </p>
             </div>
           </article>
         </div>
@@ -403,9 +169,9 @@
     <div class="container">
       <div class="site-footer__grid">
         <div>
-          <p class="brand">
-            <span class="brand__mark" aria-hidden="true">F.</span>
-            <span data-student-name>Fatima</span>
+          <p class="brand site-footer__brand">
+            <span class="brand__mark" aria-hidden="true">★</span>
+            <span data-student-name>Fatima Karimova</span>
           </p>
           <p class="muted" data-site-tagline>
             Undergraduate student studying Information Systems and building clear, dependable systems from logic gates up to the web.
@@ -419,12 +185,13 @@
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="resume.html">Interactive Resume</a></li>
+            <li><a href="games.html">Games</a></li>
           </ul>
         </div>
 
         <div>
           <h2 class="site-footer__title">Source &amp; Configuration</h2>
-          <p>
+          <p class="site-footer__repo-line">
             <a class="repo-icon-link" href="#repository-setup" data-repo-link>
               <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
@@ -439,7 +206,7 @@
       </div>
 
       <div class="site-footer__bottom">
-        <span data-site-course>SITE 1101: Principles of Information Systems</span>
+        <span><strong data-student-name>Fatima Karimova</strong> · <span data-site-course>SITE 1101: Principles of Information Systems</span></span>
         <span>Built with semantic HTML, modular CSS, and vanilla JavaScript.</span>
       </div>
     </div>

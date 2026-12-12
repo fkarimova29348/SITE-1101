@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About — Fatima | SITE 1101 Portfolio</title>
-  <meta name="description" content="Background, qualifications, coursework, skills, and community activities of Fatima, undergraduate Information Systems student.">
+  <title>About — Fatima Karimova | SITE 1101 Portfolio</title>
+  <meta name="description" content="Background, qualifications, coursework, skills, and community activities of Fatima Karimova, undergraduate Information Systems student.">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
@@ -17,8 +17,8 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="index.html">
-        <span class="brand__mark" aria-hidden="true">F.</span>
-        <span data-student-name>Fatima</span>
+        <span class="brand__mark" aria-hidden="true">★</span>
+        <span data-student-name>Fatima Karimova</span>
       </a>
 
       <button
@@ -35,6 +35,7 @@
           <li><a class="site-nav__link" href="about.html" aria-current="page">About</a></li>
           <li><a class="site-nav__link" href="projects.html">Projects</a></li>
           <li><a class="site-nav__link" href="resume.html">Interactive Resume</a></li>
+          <li><a class="site-nav__link" href="games.html">Games</a></li>
         </ul>
         <a
           class="site-nav__repo"
@@ -53,18 +54,27 @@
 
   <main id="main-content">
     <section class="page-intro" aria-labelledby="about-heading">
-      <div class="container page-intro__inner">
-        <span class="eyebrow">Background &amp; Experience</span>
-        <h1 id="about-heading">About Fatima</h1>
-        <p class="lead" data-about-intro>
-          I started this semester curious about how a physical switch becomes software on a screen. Working through small lab assignments made that bridge concrete: first with breadboards and logic gates, then with teaching beginners during Hour of Code, and now by organizing and publishing this static site.
-        </p>
+      <div class="container page-intro__layout">
+        <div class="page-intro__inner">
+          <span class="eyebrow">Background &amp; Experience</span>
+          <h1 id="about-heading">About Fatima Karimova</h1>
+          <p class="lead" data-about-intro>
+            I started this semester curious about how a physical switch becomes software on a screen. Working through small lab assignments made that bridge concrete: first with breadboards and logic gates, then with teaching beginners during Hour of Code, and now by organizing and publishing this static site.
+          </p>
+        </div>
+        <img
+          class="page-intro__mascot"
+          src="assets/images/pony-star.svg"
+          alt="Original pastel lavender pony surrounded by golden stars"
+          width="240"
+          height="240"
+        >
       </div>
     </section>
 
     <section class="section" aria-labelledby="story-heading">
       <div class="container grid-2">
-        <article class="card">
+        <article class="card card--rainbow-top">
           <h2 id="story-heading">How I approach technical work</h2>
           <p>
             My approach to studying Information Systems is practical: break a problem into small pieces, test each piece by itself, and write down what failed so I do not repeat the same mistake twice.
@@ -98,13 +108,13 @@
           <li class="timeline__item">
             <div class="timeline__period">2026 – Present</div>
             <h3>Undergraduate Studies in Information Systems</h3>
-            <p class="muted">Placeholder — Fatima can replace this line with her exact university, degree title, and expected graduation year in <code>about.html</code> and <code>data/profile.json</code>.</p>
+            <p class="muted">Placeholder — Fatima Karimova can replace this line with her exact university, degree title, and expected graduation year in <code>about.html</code> and <code>data/profile.json</code>.</p>
             <p>Relevant coursework includes <strong>SITE 1101: Principles of Information Systems</strong>, digital logic lab work, introductory robotics, structured problem solving, and collaborative Git workflows.</p>
           </li>
           <li class="timeline__item">
             <div class="timeline__period">Completed</div>
             <h3>High School Diploma</h3>
-            <p class="muted">Placeholder — Fatima can add her high school name, graduation year, and any academic distinctions.</p>
+            <p class="muted">Placeholder — Fatima Karimova can add her high school name, graduation year, and any academic distinctions.</p>
             <p>Built habits in mathematics, analytical writing, and team-based student activities before entering university.</p>
           </li>
         </ol>
@@ -138,7 +148,7 @@
             </p>
           </article>
 
-          <article class="card card--accent-top">
+          <article class="card card--rainbow-top">
             <span class="preview-card__meta">Independent Practice</span>
             <h3>Web Accessibility Testing</h3>
             <p>
@@ -159,7 +169,7 @@
         </div>
 
         <div class="grid-3">
-          <article class="card">
+          <article class="card card--accent-top">
             <h3>Systems &amp; Hardware</h3>
             <ul>
               <li>Boolean algebra and truth-table verification</li>
@@ -168,7 +178,7 @@
             </ul>
           </article>
 
-          <article class="card">
+          <article class="card card--rainbow-top">
             <h3>Web &amp; Version Control</h3>
             <ul>
               <li>Semantic HTML5 and landmark structure</li>
@@ -178,7 +188,7 @@
             </ul>
           </article>
 
-          <article class="card">
+          <article class="card card--warm-top">
             <h3>Communication &amp; Delivery</h3>
             <ul>
               <li>Explaining technical concepts clearly to beginners</li>
@@ -189,8 +199,9 @@
         </div>
 
         <div class="button-row">
-          <a class="btn btn--primary" href="projects.html">See Projects in Detail</a>
+          <a class="btn btn--primary" href="projects.html">Explore Projects</a>
           <a class="btn btn--warm" href="resume.html">Try the Interactive Resume</a>
+          <a class="btn btn--sunny" href="games.html">Play Mini Games</a>
         </div>
       </div>
     </section>
@@ -200,9 +211,9 @@
     <div class="container">
       <div class="site-footer__grid">
         <div>
-          <p class="brand">
-            <span class="brand__mark" aria-hidden="true">F.</span>
-            <span data-student-name>Fatima</span>
+          <p class="brand site-footer__brand">
+            <span class="brand__mark" aria-hidden="true">★</span>
+            <span data-student-name>Fatima Karimova</span>
           </p>
           <p class="muted" data-site-tagline>
             Undergraduate student studying Information Systems and building clear, dependable systems from logic gates up to the web.
@@ -216,12 +227,13 @@
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="resume.html">Interactive Resume</a></li>
+            <li><a href="games.html">Games</a></li>
           </ul>
         </div>
 
         <div>
           <h2 class="site-footer__title">Source &amp; Configuration</h2>
-          <p>
+          <p class="site-footer__repo-line">
             <a class="repo-icon-link" href="#repository-setup" data-repo-link>
               <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
@@ -236,7 +248,7 @@
       </div>
 
       <div class="site-footer__bottom">
-        <span data-site-course>SITE 1101: Principles of Information Systems</span>
+        <span><strong data-student-name>Fatima Karimova</strong> · <span data-site-course>SITE 1101: Principles of Information Systems</span></span>
         <span>Built with semantic HTML, modular CSS, and vanilla JavaScript.</span>
       </div>
     </div>

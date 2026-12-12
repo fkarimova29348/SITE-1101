@@ -1,17 +1,18 @@
-/* Page containers, sticky header, responsive navigation, grid helpers, and footer */
+/* Page containers, sticky pastel rainbow header, responsive navigation, grid helpers, clouds, and footer */
 .container {
   width: min(100% - 2rem, var(--container-max));
   margin-inline: auto;
 }
 
 .section {
+  position: relative;
   padding-block: var(--space-7);
 }
 
 .section--tinted {
-  background-color: var(--color-surface-alt);
-  border-top: 1px solid var(--color-border);
-  border-bottom: 1px solid var(--color-border);
+  background: linear-gradient(180deg, rgba(245, 240, 255, 0.82) 0%, rgba(255, 242, 248, 0.76) 100%);
+  border-top: 2px solid var(--color-border);
+  border-bottom: 2px solid var(--color-border);
 }
 
 .section-header {
@@ -27,14 +28,22 @@
   max-width: 58ch;
 }
 
-/* Header & Navigation */
+/* Header & Navigation with rainbow accent stripe */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: rgba(247, 244, 238, 0.96);
-  border-bottom: 1px solid var(--color-border);
-  backdrop-filter: blur(8px);
+  background-color: rgba(255, 251, 254, 0.94);
+  border-bottom: 2px solid var(--color-border);
+  backdrop-filter: blur(10px);
+}
+
+.site-header::before {
+  content: "";
+  display: block;
+  height: 5px;
+  width: 100%;
+  background: var(--rainbow-gradient);
 }
 
 .site-header__inner {
@@ -54,21 +63,23 @@
   color: var(--color-ink);
   text-decoration: none;
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.15rem;
+  font-weight: 800;
+  font-size: 1.12rem;
 }
 
 .brand__mark {
   display: inline-grid;
   place-items: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 8px;
-  background: var(--color-accent);
-  color: var(--color-ink-inverse);
-  font-family: var(--font-mono);
-  font-size: 0.95rem;
-  font-weight: 700;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: var(--rainbow-gradient);
+  color: var(--color-ink);
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(127, 53, 158, 0.22);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 800;
 }
 
 .brand:hover {
@@ -79,19 +90,20 @@
   display: none;
   align-items: center;
   gap: var(--space-2);
-  padding: 0.45rem 0.85rem;
-  border: 1.5px solid var(--color-border-strong);
-  border-radius: var(--radius-sm);
+  padding: 0.48rem 1rem;
+  border: 2px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
   background: var(--color-surface);
   color: var(--color-ink);
   font-size: var(--text-sm);
-  font-weight: 600;
+  font-weight: 700;
   cursor: pointer;
 }
 
 .nav-toggle:hover {
   border-color: var(--color-accent);
-  color: var(--color-accent);
+  background: var(--color-lavender-soft);
+  color: var(--color-accent-strong);
 }
 
 .site-nav {
@@ -119,38 +131,40 @@
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  padding: 0.45rem 0.8rem;
-  border-radius: var(--radius-sm);
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-pill);
   color: var(--color-ink);
   text-decoration: none;
   font-size: var(--text-sm);
-  font-weight: 600;
+  font-weight: 700;
   transition: background-color var(--duration-fast) var(--ease-standard),
-    color var(--duration-fast) var(--ease-standard);
+    color var(--duration-fast) var(--ease-standard),
+    transform var(--duration-fast) var(--ease-standard);
 }
 
 .site-nav__link:hover {
-  background-color: var(--color-surface-alt);
-  color: var(--color-accent-strong);
+  background-color: var(--color-pink-soft);
+  color: var(--color-warm);
 }
 
 .site-nav__link[aria-current="page"] {
-  background-color: var(--color-accent);
+  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-warm) 100%);
   color: var(--color-ink-inverse);
+  box-shadow: 0 3px 10px rgba(127, 53, 158, 0.25);
 }
 
 .site-nav__repo {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  padding: 0.42rem 0.75rem;
-  border: 1.5px solid var(--color-border-strong);
-  border-radius: var(--radius-sm);
+  padding: 0.44rem 0.85rem;
+  border: 2px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
   background: var(--color-surface);
   color: var(--color-ink);
   text-decoration: none;
   font-size: var(--text-xs);
-  font-weight: 600;
+  font-weight: 700;
   font-family: var(--font-mono);
   transition: border-color var(--duration-fast) var(--ease-standard),
     background-color var(--duration-fast) var(--ease-standard);
@@ -158,14 +172,14 @@
 
 .site-nav__repo:hover {
   border-color: var(--color-accent);
-  background: var(--color-accent-soft);
+  background: var(--color-sky-soft);
   color: var(--color-accent-strong);
 }
 
 /* Grids */
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.92fr);
   gap: var(--space-7);
   align-items: center;
 }
@@ -182,22 +196,85 @@
   gap: var(--space-5);
 }
 
+/* Dreamy pastel sky intro banner with fluffy cloud & pony accent */
 .page-intro {
+  position: relative;
+  overflow: hidden;
   padding-block: var(--space-7) var(--space-6);
-  border-bottom: 1px solid var(--color-border);
-  background: linear-gradient(180deg, var(--color-surface-alt) 0%, var(--color-bg) 100%);
+  border-bottom: 2px solid var(--color-border);
+  background: var(--sky-gradient);
+}
+
+.page-intro::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 5px;
+  background: var(--rainbow-gradient);
+}
+
+.page-intro__layout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
 }
 
 .page-intro__inner > * {
-  max-width: 62ch;
+  max-width: 60ch;
+}
+
+.page-intro__mascot {
+  width: clamp(7.5rem, 15vw, 10.5rem);
+  flex-shrink: 0;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.85);
+  border: 2px solid #ffffff;
+  box-shadow: var(--shadow-md);
+  padding: 0.4rem;
+  animation: gentle-float 4.2s ease-in-out infinite;
+}
+
+/* Decorative cloud & star strip */
+.sky-decor {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+  color: var(--color-accent);
+  font-size: 1.1rem;
+  user-select: none;
+}
+
+.sky-decor__star {
+  display: inline-block;
+  animation: gentle-twinkle 3.2s ease-in-out infinite;
+}
+
+.sky-decor__star:nth-child(2) {
+  animation-delay: 0.8s;
+}
+
+.sky-decor__star:nth-child(3) {
+  animation-delay: 1.6s;
 }
 
 /* Footer */
 .site-footer {
   margin-top: auto;
-  background-color: var(--color-surface-alt);
-  border-top: 1px solid var(--color-border);
+  position: relative;
+  background: linear-gradient(180deg, var(--color-lavender-soft) 0%, var(--color-pink-soft) 100%);
+  border-top: 2px solid var(--color-border);
   padding-block: var(--space-6);
+}
+
+.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 5px;
+  background: var(--rainbow-gradient);
 }
 
 .site-footer__grid {
@@ -213,7 +290,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-ink-muted);
+  color: var(--color-accent-strong);
   margin-bottom: var(--space-3);
 }
 
@@ -231,7 +308,7 @@
 
 .site-footer__links a {
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .site-footer__links a:hover {
@@ -246,7 +323,7 @@
 .site-footer__bottom {
   margin-top: var(--space-6);
   padding-top: var(--space-4);
-  border-top: 1px solid var(--color-border);
+  border-top: 2px dashed var(--color-border-strong);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -260,7 +337,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 /* Responsive Breakpoints */
@@ -290,6 +367,10 @@
     grid-template-columns: 1fr;
   }
 
+  .page-intro__mascot {
+    width: 6.5rem;
+  }
+
   /* Collapsible mobile menu activates only when JS is enabled so no-JS keeps nav visible */
   html.js-enhanced .nav-toggle {
     display: inline-flex;
@@ -299,7 +380,7 @@
     display: none;
     width: 100%;
     padding-top: var(--space-3);
-    border-top: 1px solid var(--color-border);
+    border-top: 2px dashed var(--color-border);
     flex-direction: column;
     align-items: stretch;
     gap: var(--space-3);
@@ -318,6 +399,6 @@
   html.js-enhanced .site-nav__repo {
     width: 100%;
     justify-content: flex-start;
-    padding: 0.65rem 0.85rem;
+    padding: 0.7rem 1rem;
   }
 }

@@ -31,7 +31,17 @@
     }
     setText("[data-home-eyebrow]", data.home.eyebrow);
     setText("[data-home-headline]", data.home.headline);
-    setText("[data-home-summary]", data.home.summary);
+
+    var introContainer = document.querySelector("[data-home-intro]");
+    if (introContainer && Array.isArray(data.home.introLines) && data.home.introLines.length > 0) {
+      introContainer.innerHTML = "";
+      data.home.introLines.forEach(function renderLine(line) {
+        var p = document.createElement("p");
+        p.className = "hero-intro__line";
+        p.textContent = line;
+        introContainer.appendChild(p);
+      });
+    }
 
     var portraitImg = document.querySelector("[data-profile-photo]");
     if (portraitImg && data.home.profilePhoto && data.home.profilePhoto.src) {
@@ -43,6 +53,34 @@
     if (data.home.profilePhoto && data.home.profilePhoto.caption) {
       setText("[data-profile-caption]", data.home.profilePhoto.caption);
     }
+  }
+
+  function hydrateProjectPreviews(data) {
+    if (!data || !Array.isArray(data.projects)) {
+      return;
+    }
+
+    data.projects.forEach(function updatePreview(project) {
+      var cards = document.querySelectorAll('[data-project-sync="' + project.id + '"]');
+      cards.forEach(function applyCard(card) {
+        var titleEl = card.querySelector("[data-project-title]");
+        var summaryEl = card.querySelector("[data-project-summary]");
+        var imgEl = card.querySelector("[data-project-image]");
+
+        if (titleEl && project.title) {
+          titleEl.textContent = project.title;
+        }
+        if (summaryEl && project.summary) {
+          summaryEl.textContent = project.summary;
+        }
+        if (imgEl && project.image) {
+          imgEl.setAttribute("src", project.image);
+          if (project.imageAlt) {
+            imgEl.setAttribute("alt", project.imageAlt);
+          }
+        }
+      });
+    });
   }
 
   function hydrateAbout(data) {
@@ -68,6 +106,7 @@
       .then(function onData(data) {
         hydrateShared(data);
         hydrateHome(data);
+        hydrateProjectPreviews(data);
         hydrateAbout(data);
         document.dispatchEvent(new CustomEvent("profile:loaded", { detail: data }));
         return data;

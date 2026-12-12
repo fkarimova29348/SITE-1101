@@ -40,7 +40,7 @@
     });
   });
 
-  /* Hydrate editable project copy from data/profile.json if modified by Fatima */
+  /* Hydrate editable project copy from data/profile.json */
   function syncProjectsFromJson(data) {
     if (!data || !Array.isArray(data.projects)) {
       return;
@@ -54,8 +54,6 @@
 
       var titleEl = article.querySelector("[data-project-title]");
       var summaryEl = article.querySelector("[data-project-summary]");
-      var challengeEl = article.querySelector("[data-project-challenge]");
-      var outcomeEl = article.querySelector("[data-project-outcome]");
       var imgEl = article.querySelector("[data-project-image]");
 
       if (titleEl && project.title) {
@@ -63,12 +61,6 @@
       }
       if (summaryEl && project.summary) {
         summaryEl.textContent = project.summary;
-      }
-      if (challengeEl && project.challenge) {
-        challengeEl.textContent = project.challenge;
-      }
-      if (outcomeEl && project.outcome) {
-        outcomeEl.textContent = project.outcome;
       }
       if (imgEl && project.image) {
         imgEl.setAttribute("src", project.image);

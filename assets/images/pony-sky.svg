@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="pony-sky-title">
+  <title id="pony-sky-title">Original pastel sky-blue pony leaping over a rainbow</title>
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dff4ff" />
+      <stop offset="100%" stop-color="#f5edff" />
+    </linearGradient>
+    <linearGradient id="mane3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff9ecf" />
+      <stop offset="50%" stop-color="#ffe57f" />
+      <stop offset="100%" stop-color="#b99dff" />
+    </linearGradient>
+  </defs>
+
+  <rect width="240" height="240" rx="32" fill="url(#sky3)" />
+
+  <!-- Soft background clouds -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="52" cy="64" r="16" />
+    <circle cx="68" cy="60" r="18" />
+    <circle cx="84" cy="65" r="14" />
+    <circle cx="178" cy="54" r="14" />
+    <circle cx="192" cy="52" r="16" />
+    <circle cx="206" cy="56" r="12" />
+  </g>
+
+  <!-- Rainbow bridge under pony -->
+  <path d="M24 202 Q120 144 216 202" fill="none" stroke="#ff99cc" stroke-width="10" stroke-linecap="round" />
+  <path d="M28 210 Q120 154 212 210" fill="none" stroke="#ffe57f" stroke-width="10" stroke-linecap="round" />
+  <path d="M32 218 Q120 164 208 218" fill="none" stroke="#92e3c4" stroke-width="10" stroke-linecap="round" />
+
+  <!-- Tail -->
+  <path d="M72 122 C42 108, 34 138, 52 154 C64 162, 78 152, 82 138 Z" fill="url(#mane3)" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Back legs (prancing) -->
+  <rect x="78" y="138" width="16" height="36" rx="8" transform="rotate(18 86 156)" fill="#b3e1ff" stroke="#5b3f75" stroke-width="3" />
+  <rect x="134" y="136" width="16" height="36" rx="8" transform="rotate(-22 142 154)" fill="#b3e1ff" stroke="#5b3f75" stroke-width="3" />
+
+  <!-- Body -->
+  <ellipse cx="116" cy="128" rx="42" ry="25" fill="#ccecff" stroke="#5b3f75" stroke-width="3" />
+
+  <!-- Front legs -->
+  <rect x="92" y="140" width="16" height="36" rx="8" transform="rotate(14 100 158)" fill="#ccecff" stroke="#5b3f75" stroke-width="3" />
+  <rect x="146" y="136" width="16" height="36" rx="8" transform="rotate(-26 154 154)" fill="#ccecff" stroke="#5b3f75" stroke-width="3" />
+
+  <!-- Neck & Mane -->
+  <path d="M136 114 C144 94, 152 86, 166 86 L166 114 Z" fill="#ccecff" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+  <path d="M132 82 C110 88, 108 118, 128 124 C142 128, 150 112, 148 92 Z" fill="url(#mane3)" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Ear -->
+  <path d="M144 68 L152 46 L164 66 Z" fill="#ccecff" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+  <path d="M149 64 L153 53 L159 63 Z" fill="#ff9ecf" />
+
+  <!-- Head & snout -->
+  <circle cx="162" cy="88" r="24" fill="#ccecff" stroke="#5b3f75" stroke-width="3" />
+  <ellipse cx="182" cy="94" rx="14" ry="11" fill="#ccecff" stroke="#5b3f75" stroke-width="3" />
+  <rect x="158" y="80" width="24" height="22" rx="8" fill="#ccecff" />
+
+  <!-- Forelock -->
+  <path d="M146 68 C160 54, 180 62, 180 78 C168 74, 156 78, 146 86 Z" fill="url(#mane3)" stroke="#5b3f75" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Eye, blush, smile -->
+  <circle cx="166" cy="85" r="5" fill="#3b2654" />
+  <circle cx="168" cy="83" r="2" fill="#ffffff" />
+  <ellipse cx="174" cy="95" rx="5.5" ry="3.2" fill="#ff96c5" opacity="0.65" />
+  <path d="M180 98 Q185 102 190 98" fill="none" stroke="#5b3f75" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="188" cy="90" r="1.5" fill="#5b3f75" />
+
+  <!-- Little sparkle -->
+  <path d="M118 42 L120.5 48 L126.5 50.5 L120.5 53 L118 59 L115.5 53 L109.5 50.5 L115.5 48 Z" fill="#ffd95a" />
+</svg>

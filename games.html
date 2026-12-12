@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games — Fatima Karimova | SITE 1101 Portfolio</title>
+  <meta name="description" content="Play Pony Memory Match and Star Catcher on Fatima Karimova's cheerful rainbow pony SITE 1101 portfolio website.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/games.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">★</span>
+        <span data-student-name>Fatima Karimova</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        data-nav-toggle
+      >Menu</button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation" data-primary-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+          <li><a class="site-nav__link" href="projects.html">Projects</a></li>
+          <li><a class="site-nav__link" href="resume.html">Interactive Resume</a></li>
+          <li><a class="site-nav__link" href="games.html" aria-current="page">Games</a></li>
+        </ul>
+        <a
+          class="site-nav__repo"
+          href="#repository-setup"
+          data-repo-link
+          aria-label="Website GitHub repository link"
+        >
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+          </svg>
+          <span>GitHub Repo</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-intro" aria-labelledby="games-heading">
+      <div class="container page-intro__layout">
+        <div class="page-intro__inner">
+          <span class="eyebrow">Rainbow Pony Arcade</span>
+          <h1 id="games-heading">Games</h1>
+          <p class="lead">
+            Take a colorful break and play two original mini games built with plain HTML, CSS, and JavaScript. Both games work smoothly with keyboard and touch controls!
+          </p>
+          <div class="button-row">
+            <a class="btn btn--primary btn--sm" href="#memory-game">Jump to Pony Memory Match</a>
+            <a class="btn btn--warm btn--sm" href="#star-catcher-game">Jump to Star Catcher</a>
+          </div>
+        </div>
+        <img
+          class="page-intro__mascot"
+          src="assets/images/pony-cloud.svg"
+          alt="Original pastel pink rainbow pony resting on a fluffy cloud"
+          width="240"
+          height="240"
+        >
+      </div>
+    </section>
+
+    <section class="section" aria-label="Interactive mini games">
+      <div class="container">
+        <noscript>
+          <div class="noscript-banner">
+            <strong>JavaScript is currently disabled.</strong> Please enable JavaScript in your browser to play Pony Memory Match and Star Catcher.
+          </div>
+        </noscript>
+
+        <div class="games-shell">
+          <!-- GAME 1: PONY MEMORY MATCH -->
+          <article class="game-panel" id="memory-game" aria-labelledby="memory-heading">
+            <div class="game-panel__top">
+              <div class="game-panel__intro">
+                <span class="eyebrow">Game 01 · Matching Puzzle</span>
+                <h2 id="memory-heading">Pony Memory Match</h2>
+                <p class="muted">
+                  Flip two pastel cards at a time to match all 6 original rainbow pony friends. Tap or click any card, or use <kbd>Arrow</kbd> keys / <kbd>WASD</kbd> and <kbd>Enter</kbd>/<kbd>Space</kbd>.
+                </p>
+              </div>
+            </div>
+
+            <div class="game-hud">
+              <div class="game-hud__stats">
+                <span class="hud-pill hud-pill--highlight" data-memory-moves>Moves: 0</span>
+                <span class="hud-pill" data-memory-pairs>Matched: 0 / 6</span>
+              </div>
+              <div class="game-hud__controls">
+                <button class="btn btn--primary btn--sm" type="button" data-memory-restart>Restart</button>
+              </div>
+            </div>
+
+            <div
+              class="memory-grid"
+              role="region"
+              aria-label="Pony Memory Match card grid"
+              data-memory-grid
+            ></div>
+
+            <p class="game-status-banner" role="status" aria-live="polite" data-memory-status>
+              Pick any two cards to start matching the rainbow ponies!
+            </p>
+          </article>
+
+          <!-- GAME 2: STAR CATCHER -->
+          <article class="game-panel" id="star-catcher-game" aria-labelledby="catcher-heading">
+            <div class="game-panel__top">
+              <div class="game-panel__intro">
+                <span class="eyebrow">Game 02 · Sky Arcade</span>
+                <h2 id="catcher-heading">Star Catcher</h2>
+                <p class="muted">
+                  Guide the rainbow pony across the pastel sky to catch falling golden stars (+1) and rare rainbow stars (+3)! Move with <kbd>←</kbd> <kbd>→</kbd> / <kbd>A</kbd> <kbd>D</kbd>, touch-drag on the sky, or tap the buttons below.
+                </p>
+              </div>
+            </div>
+
+            <div class="game-hud">
+              <div class="game-hud__stats">
+                <span class="hud-pill hud-pill--highlight" data-catcher-score>Score: 0</span>
+                <span class="hud-pill" data-catcher-best>Best: 0</span>
+              </div>
+              <div class="game-hud__controls">
+                <button class="btn btn--primary btn--sm" type="button" data-catcher-start>Start</button>
+                <button class="btn btn--sunny btn--sm" type="button" data-catcher-pause disabled>Pause</button>
+                <button class="btn btn--secondary btn--sm" type="button" data-catcher-restart>Restart</button>
+              </div>
+            </div>
+
+            <div class="catcher-stage-wrap">
+              <div
+                class="catcher-stage"
+                tabindex="0"
+                role="region"
+                aria-label="Star Catcher playfield. Press Start, then use Left and Right arrow keys or touch to move the pony."
+                data-catcher-stage
+              >
+                <div class="catcher-cloud catcher-cloud--1" aria-hidden="true"></div>
+                <div class="catcher-cloud catcher-cloud--2" aria-hidden="true"></div>
+                <div class="catcher-cloud catcher-cloud--3" aria-hidden="true"></div>
+                <div class="catcher-ground" aria-hidden="true"></div>
+
+                <div class="catcher-stars-layer" data-catcher-stars aria-hidden="true"></div>
+
+                <div class="catcher-pony" data-catcher-pony style="left: 50%;" aria-hidden="true">
+                  <img
+                    src="assets/images/pony-catcher.svg"
+                    alt=""
+                    width="180"
+                    height="130"
+                  >
+                </div>
+
+                <div class="catcher-overlay" data-catcher-overlay>
+                  <div class="catcher-overlay__box">
+                    <h3 data-catcher-overlay-title>Ready to catch stars? ✨</h3>
+                    <p class="muted" data-catcher-overlay-text>
+                      Press <strong>Start</strong> to launch the falling stars! Use keyboard arrows, A/D, or touch-drag to catch them.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="catcher-touch-controls" aria-label="Touch and button movement controls for Star Catcher">
+                <button class="catcher-pad-btn" type="button" data-catcher-left aria-label="Move pony left">
+                  ← Move Left
+                </button>
+                <button class="catcher-pad-btn" type="button" data-catcher-right aria-label="Move pony right">
+                  Move Right →
+                </button>
+              </div>
+
+              <p class="catcher-hint">
+                Keyboard tip: Focus the sky or use <kbd>←</kbd>/<kbd>→</kbd> or <kbd>A</kbd>/<kbd>D</kbd> while playing. Press <kbd>P</kbd> to pause or resume.
+              </p>
+
+              <p class="game-status-banner" role="status" aria-live="polite" data-catcher-status>
+                Press Start to begin Star Catcher!
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="repository-setup">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <p class="brand site-footer__brand">
+            <span class="brand__mark" aria-hidden="true">★</span>
+            <span data-student-name>Fatima Karimova</span>
+          </p>
+          <p class="muted" data-site-tagline>
+            Undergraduate student studying Information Systems and building clear, dependable systems from logic gates up to the web.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__title">Pages</h2>
+          <ul class="site-footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Interactive Resume</a></li>
+            <li><a href="games.html">Games</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__title">Source &amp; Configuration</h2>
+          <p class="site-footer__repo-line">
+            <a class="repo-icon-link" href="#repository-setup" data-repo-link>
+              <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+              </svg>
+              <span>Website GitHub Repository</span>
+            </a>
+          </p>
+          <p class="repo-note-box" data-repo-status>
+            Repository link placeholder: set <code>site.repositoryUrl</code> in <code>data/profile.json</code> to point all GitHub icons to your live repository.
+          </p>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span><strong data-student-name>Fatima Karimova</strong> · <span data-site-course>SITE 1101: Principles of Information Systems</span></span>
+        <span>Built with semantic HTML, modular CSS, and vanilla JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+  <script src="js/data-loader.js" defer></script>
+  <script src="js/games.js" defer></script>
+</body>
+</html>
