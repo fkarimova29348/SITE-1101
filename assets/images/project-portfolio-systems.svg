@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="p4-title p4-desc">
+  <title id="p4-title">Project 4: Modular Portfolio Architecture Diagram</title>
+  <desc id="p4-desc">Architecture block diagram connecting HTML pages, modular CSS stylesheets, data/profile.json, and the Circuit Switchboard interactive resume script.</desc>
+
+  <rect width="640" height="400" fill="#efeae0" />
+  <rect x="44" y="42" width="552" height="298" rx="16" fill="#ffffff" stroke="#c8c0b2" stroke-width="2" />
+
+  <!-- Top row: Pages -->
+  <rect x="78" y="74" width="112" height="54" rx="8" fill="#0e5a5a" />
+  <text x="134" y="106" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">index.html</text>
+
+  <rect x="206" y="74" width="112" height="54" rx="8" fill="#0e5a5a" />
+  <text x="262" y="106" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">about.html</text>
+
+  <rect x="334" y="74" width="112" height="54" rx="8" fill="#0e5a5a" />
+  <text x="390" y="106" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">projects.html</text>
+
+  <rect x="462" y="74" width="102" height="54" rx="8" fill="#b04622" />
+  <text x="513" y="106" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#ffffff">resume.html</text>
+
+  <!-- Connector lines -->
+  <path d="M 134 128 V 176 M 262 128 V 176 M 390 128 V 176 M 513 128 V 176" stroke="#9e9689" stroke-width="2.5" />
+  <path d="M 134 176 H 513" stroke="#9e9689" stroke-width="2.5" />
+  <path d="M 186 176 V 214 M 320 176 V 214 M 462 176 V 214" stroke="#0e5a5a" stroke-width="2.5" />
+
+  <!-- Bottom modules -->
+  <rect x="78" y="214" width="154" height="92" rx="10" fill="#f7f4ee" stroke="#0e5a5a" stroke-width="2" />
+  <text x="155" y="244" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#0e5a5a">css/</text>
+  <text x="155" y="268" text-anchor="middle" font-family="monospace" font-size="11" fill="#45515c">tokens · base</text>
+  <text x="155" y="286" text-anchor="middle" font-family="monospace" font-size="11" fill="#45515c">layout · game</text>
+
+  <rect x="248" y="214" width="144" height="92" rx="10" fill="#faeae3" stroke="#b04622" stroke-width="2" />
+  <text x="320" y="244" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#b04622">data/</text>
+  <text x="320" y="268" text-anchor="middle" font-family="monospace" font-size="11" fill="#182026">profile.json</text>
+  <text x="320" y="286" text-anchor="middle" font-family="monospace" font-size="11" fill="#45515c">single source</text>
+
+  <rect x="408" y="214" width="156" height="92" rx="10" fill="#e0f0ee" stroke="#0e5a5a" stroke-width="2" />
+  <text x="486" y="244" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#0a4444">js/</text>
+  <text x="486" y="268" text-anchor="middle" font-family="monospace" font-size="11" fill="#182026">site · projects</text>
+  <text x="486" y="286" text-anchor="middle" font-family="monospace" font-size="11" fill="#182026">circuit-game.js</text>
+
+  <text x="320" y="374" text-anchor="middle" font-family="monospace" font-size="13" fill="#45515c">PROJECT 04 · STATIC MODULAR PORTFOLIO &amp; INTERACTIVE RESUME</text>
+</svg>
